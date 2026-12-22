@@ -1,0 +1,585 @@
+{
+"model_reasoning_summary": "I prioritized team-level MUST coverage, then SHOULD coverage, then COULD breadth, using prior collaboration as a tie-breaker and avoiding unnecessary redundancy. Competencies are from base_final.json , project priorities from target_projects.json , and collaboration evidence from Graph_DB_real.json .",
+"recommendations": [
+{
+"project_id": "P1",
+"project_name": "P1",
+"team_size": 9,
+"recommended_team": [
+{
+"developer_id": "Dev_178",
+"reason": "Covers MUST Mobile and Web; adds SHOULD Artificial Intelligence, Cloud, AWS, Android, and Java; prior link to Dev_655 (N=4, w=1.0)."
+},
+{
+"developer_id": "Dev_655",
+"reason": "Covers MUST Mobile and Web; adds SHOULD Artificial Intelligence, Cloud, AWS, Docker, and Java; prior link to Dev_178 (N=4, w=1.0)."
+},
+{
+"developer_id": "Dev_183",
+"reason": "Covers MUST Mobile and Web; adds SHOULD Artificial Intelligence, Cloud, AWS, Android, and Java; prior link to Dev_486 (N=3, w=0.75)."
+},
+{
+"developer_id": "Dev_486",
+"reason": "Covers MUST Mobile and Web; adds SHOULD Artificial Intelligence, Cloud, AWS, Android, and Java; prior link to Dev_183 (N=3, w=0.75)."
+},
+{
+"developer_id": "Dev_145",
+"reason": "Covers MUST Mobile and Web; adds SHOULD Cloud, AWS, Android, and Java; prior link to Dev_81 (N=6, w=0.8)."
+},
+{
+"developer_id": "Dev_81",
+"reason": "Covers MUST Web; adds SHOULD Cloud, AWS, Docker, and Java; prior link to Dev_145 (N=6, w=0.8)."
+},
+{
+"developer_id": "Dev_202",
+"reason": "Covers MUST Web; adds SHOULD Cloud, AWS, Docker, and Java; prior link to Dev_81 (N=4, w=1.0)."
+},
+{
+"developer_id": "Dev_333",
+"reason": "Covers MUST Mobile and Web; adds SHOULD Artificial Intelligence, Cloud, AWS, Android, and Java; prior link to Dev_202 (N=4, w=1.0)."
+},
+{
+"developer_id": "Dev_205",
+"reason": "Covers MUST Mobile and Web; adds SHOULD Artificial Intelligence, Cloud, AWS, Android, and Java; prior link to Dev_145 (N=2, w=0.5)."
+}
+],
+"must_coverage_summary": "Full MUST coverage: Mobile and Web.",
+"should_could_summary": "All 13 SHOULD requirements are covered, including Artificial Intelligence, Cloud, IoT, AWS, Android, and Docker. COULD coverage: 53/65.",
+"collaboration_summary": "Collaboration edges for 14/36 pairs; strongest: Dev_145–Dev_81 (N=6, w=0.8); Dev_178–Dev_655 (N=4, w=1.0).",
+"main_limitation": "Priority coverage is complete, but graph connectivity is sparse; COULD gaps include Chrome OS, Ginga, and Jetpack Compose."
+},
+{
+"project_id": "P10",
+"project_name": "P10",
+"team_size": 8,
+"recommended_team": [
+{
+"developer_id": "Dev_183",
+"reason": "Covers MUST Web; adds SHOULD Artificial Intelligence, Cloud, AWS, Amazon Kendra, and CSS; prior link to Dev_486 (N=3, w=0.75)."
+},
+{
+"developer_id": "Dev_354",
+"reason": "Covers MUST Web; adds SHOULD Artificial Intelligence, Cloud, AWS, AWS Glue, and CSS; prior link to Dev_326 (N=2, w=0.5)."
+},
+{
+"developer_id": "Dev_486",
+"reason": "Covers MUST Web; adds SHOULD Artificial Intelligence, Cloud, AWS, Amazon Bedrock, and CSS; prior link to Dev_183 (N=3, w=0.75)."
+},
+{
+"developer_id": "Dev_145",
+"reason": "Covers MUST Web; adds SHOULD Cloud, Hardware, AWS, Android, and CSS; prior link to Dev_205 (N=2, w=0.5)."
+},
+{
+"developer_id": "Dev_205",
+"reason": "Covers MUST Web; adds SHOULD Artificial Intelligence, Cloud, AWS, Android, and HTML; prior link to Dev_250 (N=4, w=1.0)."
+},
+{
+"developer_id": "Dev_250",
+"reason": "Covers MUST Web; adds SHOULD Artificial Intelligence, Cloud, AWS, Angular, and CSS; prior link to Dev_205 (N=4, w=1.0)."
+},
+{
+"developer_id": "Dev_326",
+"reason": "Covers MUST Web; adds SHOULD Artificial Intelligence, Cloud, AWS, Docker, and CSS; prior link to Dev_354 (N=2, w=0.5)."
+},
+{
+"developer_id": "Dev_479",
+"reason": "Covers MUST Web; adds SHOULD Artificial Intelligence, Cloud, AWS, Android, and CSS; prior link to Dev_354 (N=2, w=0.5)."
+}
+],
+"must_coverage_summary": "Full MUST coverage: Web.",
+"should_could_summary": "All 27 SHOULD requirements are covered, including Artificial Intelligence, Cloud, Hardware, Mobile, AWS, and AWS Glue. COULD coverage: 62/72.",
+"collaboration_summary": "Collaboration edges for 12/28 pairs; strongest: Dev_205–Dev_250 (N=4, w=1.0); Dev_183–Dev_486 (N=3, w=0.75).",
+"main_limitation": "No MUST/SHOULD gap; remaining COULD gaps include Azure OpenAI, FFmpeg, and Langflow."
+},
+{
+"project_id": "P11",
+"project_name": "P11",
+"team_size": 9,
+"recommended_team": [
+{
+"developer_id": "Dev_145",
+"reason": "Adds SHOULD Cloud, Web, Docker, and C; prior link to Dev_81 (N=6, w=0.8)."
+},
+{
+"developer_id": "Dev_81",
+"reason": "Adds SHOULD Cloud, Web, Docker, and C; prior link to Dev_145 (N=6, w=0.8)."
+},
+{
+"developer_id": "Dev_202",
+"reason": "Adds SHOULD Cloud, Web, Docker, and C; prior link to Dev_81 (N=4, w=1.0)."
+},
+{
+"developer_id": "Dev_205",
+"reason": "Adds SHOULD Cloud, Web, Docker, and C; prior link to Dev_250 (N=4, w=1.0)."
+},
+{
+"developer_id": "Dev_250",
+"reason": "Adds SHOULD Cloud, Web, Docker, and C; prior link to Dev_205 (N=4, w=1.0)."
+},
+{
+"developer_id": "Dev_333",
+"reason": "Adds SHOULD Cloud, Web, Docker, and Java; prior link to Dev_202 (N=4, w=1.0)."
+},
+{
+"developer_id": "Dev_183",
+"reason": "Adds SHOULD Cloud, Web, Docker, and Java; prior link to Dev_333 (N=3, w=0.75)."
+},
+{
+"developer_id": "Dev_486",
+"reason": "Adds SHOULD Cloud, Web, Docker, and C; prior link to Dev_183 (N=3, w=0.75)."
+},
+{
+"developer_id": "Dev_372",
+"reason": "Adds SHOULD Cloud, Web, Docker, and C; prior link to Dev_486 (N=2, w=0.5)."
+}
+],
+"must_coverage_summary": "No MUST requirements are defined.",
+"should_could_summary": "All 5 SHOULD requirements are covered, including Cloud, Web, Docker, C, and Java. COULD coverage: 40/56.",
+"collaboration_summary": "Collaboration edges for 18/36 pairs; strongest: Dev_145–Dev_81 (N=6, w=0.8); Dev_81–Dev_202 (N=4, w=1.0).",
+"main_limitation": "No MUST/SHOULD gap; remaining COULD gaps include Extended Reality, EasyOCR, and FastAPI."
+},
+{
+"project_id": "P12",
+"project_name": "P12",
+"team_size": 4,
+"recommended_team": [
+{
+"developer_id": "Dev_335",
+"reason": "Adds SHOULD Cloud, Embedded Systems, Docker, Unity, and Bash; prior link to Dev_716 (N=2, w=0.5)."
+},
+{
+"developer_id": "Dev_716",
+"reason": "Adds SHOULD Cloud, Embedded Systems, Docker, Unity, and Bash; prior link to Dev_335 (N=2, w=0.5)."
+},
+{
+"developer_id": "Dev_648",
+"reason": "Adds SHOULD Cloud, Embedded Systems, Docker, Unity, and C; prior link to Dev_716 (N=2, w=0.5)."
+},
+{
+"developer_id": "Dev_479",
+"reason": "Adds SHOULD Cloud, Docker, iOS, and Bash; prior link to Dev_335 (N=1, w=0.25)."
+}
+],
+"must_coverage_summary": "No MUST requirements are defined.",
+"should_could_summary": "All 9 SHOULD requirements are covered, including Cloud, Embedded Systems, Docker, Unity, iOS, and Bash. COULD coverage: 28/28.",
+"collaboration_summary": "Collaboration edges for 6/6 pairs; strongest: Dev_335–Dev_716 (N=2, w=0.5); Dev_716–Dev_648 (N=2, w=0.5).",
+"main_limitation": "No stated technical gap; remaining risk is ordinary role overlap and execution coordination."
+},
+{
+"project_id": "P13",
+"project_name": "P13",
+"team_size": 4,
+"recommended_team": [
+{
+"developer_id": "Dev_335",
+"reason": "Covers MUST NumPy, C, and Python; adds SHOULD Web and Linux; prior link to Dev_716 (N=2, w=0.5)."
+},
+{
+"developer_id": "Dev_716",
+"reason": "Covers MUST C and Python; adds SHOULD C++; prior link to Dev_335 (N=2, w=0.5)."
+},
+{
+"developer_id": "Dev_648",
+"reason": "Covers MUST Hardware, C, and Python; adds SHOULD Web; prior link to Dev_716 (N=2, w=0.5)."
+},
+{
+"developer_id": "Dev_169",
+"reason": "Covers MUST Hardware, C, and Python; adds SHOULD Web, Linux, and C++."
+}
+],
+"must_coverage_summary": "Full MUST coverage: Hardware, NumPy, C, and Python.",
+"should_could_summary": "All 3 SHOULD requirements are covered, including Web, Linux, and C++. COULD coverage: 6/8.",
+"collaboration_summary": "Collaboration edges for 3/6 pairs; strongest: Dev_335–Dev_716 (N=2, w=0.5); Dev_716–Dev_648 (N=2, w=0.5).",
+"main_limitation": "No MUST/SHOULD gap; remaining COULD gaps include HMI and PyTorch."
+},
+{
+"project_id": "P14",
+"project_name": "P14",
+"team_size": 4,
+"recommended_team": [
+{
+"developer_id": "Dev_250",
+"reason": "Covers MUST Web, Angular, Progressive Web App (PWA), and CSS; adds SHOULD Docker, Flask, and Java; prior link to Dev_205 (N=4, w=1.0)."
+},
+{
+"developer_id": "Dev_205",
+"reason": "Covers MUST Web, Angular, and Progressive Web App (PWA); adds SHOULD Docker and Java; prior link to Dev_250 (N=4, w=1.0)."
+},
+{
+"developer_id": "Dev_202",
+"reason": "Covers MUST Web, Angular, and CSS; adds SHOULD Docker and Java; prior link to Dev_333 (N=4, w=1.0)."
+},
+{
+"developer_id": "Dev_333",
+"reason": "Covers MUST Web, Angular, and CSS; adds SHOULD Docker and Java; prior link to Dev_202 (N=4, w=1.0)."
+}
+],
+"must_coverage_summary": "Full MUST coverage: Web, Angular, Progressive Web App (PWA), and CSS.",
+"should_could_summary": "All 4 SHOULD requirements are covered, including Docker, Flask, Java, and JavaScript. COULD coverage: 25/45.",
+"collaboration_summary": "Collaboration edges for 5/6 pairs; strongest: Dev_250–Dev_205 (N=4, w=1.0); Dev_202–Dev_333 (N=4, w=1.0).",
+"main_limitation": "No MUST/SHOULD gap; remaining COULD gaps include GenieACS, Google Maps, and Ionic."
+},
+{
+"project_id": "P15",
+"project_name": "P15",
+"team_size": 5,
+"recommended_team": [
+{
+"developer_id": "Dev_183",
+"reason": "Adds SHOULD Artificial Intelligence, Cloud, AWS, Android, and HTML; prior link to Dev_486 (N=3, w=0.75)."
+},
+{
+"developer_id": "Dev_486",
+"reason": "Adds SHOULD Artificial Intelligence, Cloud, AWS, Android, and HTML; prior link to Dev_183 (N=3, w=0.75)."
+},
+{
+"developer_id": "Dev_308",
+"reason": "Adds SHOULD Cloud, IoT, AWS, Android, and HTML; prior link to Dev_465 (N=2, w=0.5)."
+},
+{
+"developer_id": "Dev_582",
+"reason": "Adds SHOULD Artificial Intelligence, Cloud, Android, Angular, and Java; prior link to Dev_465 (N=4, w=1.0)."
+},
+{
+"developer_id": "Dev_465",
+"reason": "Adds SHOULD Artificial Intelligence, Hardware, AWS, Android, and Java; prior link to Dev_582 (N=4, w=1.0)."
+}
+],
+"must_coverage_summary": "No MUST requirements are defined.",
+"should_could_summary": "All 23 SHOULD requirements are covered, including Artificial Intelligence, Cloud, Hardware, IoT, SCADA, and Web. COULD coverage: 22/31.",
+"collaboration_summary": "Collaboration edges for 3/10 pairs; strongest: Dev_582–Dev_465 (N=4, w=1.0); Dev_183–Dev_486 (N=3, w=0.75).",
+"main_limitation": "Priority coverage is complete, but graph connectivity is sparse; COULD gaps include Langflow, NestJS, and Pandas."
+},
+{
+"project_id": "P16",
+"project_name": "P16",
+"team_size": 9,
+"recommended_team": [
+{
+"developer_id": "Dev_183",
+"reason": "Adds SHOULD Cloud, Mobile, AWS, AWS Lambda, and HTML; prior link to Dev_486 (N=3, w=0.75)."
+},
+{
+"developer_id": "Dev_486",
+"reason": "Adds SHOULD Cloud, Mobile, AWS, AWS Lambda, and HTML; prior link to Dev_183 (N=3, w=0.75)."
+},
+{
+"developer_id": "Dev_250",
+"reason": "Adds SHOULD Cloud, Mobile, AWS, Angular, and HTML; prior link to Dev_205 (N=4, w=1.0)."
+},
+{
+"developer_id": "Dev_205",
+"reason": "Adds SHOULD Cloud, Mobile, AWS, Angular, and HTML; prior link to Dev_250 (N=4, w=1.0)."
+},
+{
+"developer_id": "Dev_202",
+"reason": "Adds SHOULD Cloud, Web, AWS, Angular, and HTML; prior link to Dev_333 (N=4, w=1.0)."
+},
+{
+"developer_id": "Dev_333",
+"reason": "Adds SHOULD Cloud, Mobile, AWS, Angular, and HTML; prior link to Dev_202 (N=4, w=1.0)."
+},
+{
+"developer_id": "Dev_145",
+"reason": "Adds SHOULD Cloud, Mobile, AWS, Angular, and HTML; prior link to Dev_81 (N=6, w=0.8)."
+},
+{
+"developer_id": "Dev_81",
+"reason": "Adds SHOULD Cloud, Web, AWS, Angular, and HTML; prior link to Dev_145 (N=6, w=0.8)."
+},
+{
+"developer_id": "Dev_679",
+"reason": "Adds SHOULD Cloud, Mobile, AWS, AWS Lambda, and HTML; prior link to Dev_486 (N=2, w=0.5)."
+}
+],
+"must_coverage_summary": "No MUST requirements are defined.",
+"should_could_summary": "All 12 SHOULD requirements are covered, including Cloud, Mobile, Web, AWS, AWS Lambda, and Angular. COULD coverage: 48/57.",
+"collaboration_summary": "Collaboration edges for 22/36 pairs; strongest: Dev_145–Dev_81 (N=6, w=0.8); Dev_250–Dev_205 (N=4, w=1.0).",
+"main_limitation": "No MUST/SHOULD gap; remaining COULD gaps include HMI, Hugging Face Transformers, and Ionic."
+},
+{
+"project_id": "P2",
+"project_name": "P2",
+"team_size": 8,
+"recommended_team": [
+{
+"developer_id": "Dev_169",
+"reason": "Adds SHOULD Artificial Intelligence, Cloud, Docker, FastAPI, and Bash; prior link to Dev_479 (N=1, w=0.25)."
+},
+{
+"developer_id": "Dev_479",
+"reason": "Adds SHOULD Artificial Intelligence, Cloud, AWS, Docker, and Bash; prior link to Dev_177 (N=2, w=0.5)."
+},
+{
+"developer_id": "Dev_177",
+"reason": "Adds SHOULD Cloud, Embedded Systems, Docker, FastAPI, and C; prior link to Dev_479 (N=2, w=0.5)."
+},
+{
+"developer_id": "Dev_465",
+"reason": "Adds SHOULD Artificial Intelligence, Embedded Systems, AWS, Docker, and C; prior link to Dev_479 (N=2, w=0.5)."
+},
+{
+"developer_id": "Dev_486",
+"reason": "Adds SHOULD Artificial Intelligence, Cloud, AWS, Docker, and C; prior link to Dev_145 (N=1, w=0.25)."
+},
+{
+"developer_id": "Dev_145",
+"reason": "Adds SHOULD Cloud, Web, AWS, Docker, and C; prior link to Dev_479 (N=2, w=0.5)."
+},
+{
+"developer_id": "Dev_178",
+"reason": "Adds SHOULD Artificial Intelligence, Cloud, AWS, Linux, and C."
+},
+{
+"developer_id": "Dev_365",
+"reason": "Adds SHOULD Artificial Intelligence, Cloud, AWS, Docker, and C; prior link to Dev_465 (N=2, w=0.5)."
+}
+],
+"must_coverage_summary": "No MUST requirements are defined.",
+"should_could_summary": "All 20 SHOULD requirements are covered, including Artificial Intelligence, Cloud, Embedded Systems, IoT, Web, and AWS. COULD coverage: 50/57.",
+"collaboration_summary": "Collaboration edges for 8/28 pairs; strongest: Dev_479–Dev_177 (N=2, w=0.5); Dev_479–Dev_465 (N=2, w=0.5).",
+"main_limitation": "Priority coverage is complete, but graph connectivity is sparse; COULD gaps include Extended Reality, MLflow, and Maven."
+},
+{
+"project_id": "P3",
+"project_name": "P3",
+"team_size": 5,
+"recommended_team": [
+{
+"developer_id": "Dev_538",
+"reason": "Covers MUST Cloud, AWS, and Docker; adds SHOULD Artificial Intelligence, Mobile, AWS Step Functions, Amazon ECS, and Python; prior link to Dev_486 (N=1, w=0.25)."
+},
+{
+"developer_id": "Dev_183",
+"reason": "Covers MUST Cloud, AWS, and Docker; adds SHOULD Artificial Intelligence, Mobile, AWS Step Functions, Android, and HTML; prior link to Dev_486 (N=3, w=0.75)."
+},
+{
+"developer_id": "Dev_486",
+"reason": "Covers MUST Cloud, AWS, and Docker; adds SHOULD Artificial Intelligence, Mobile, Amazon S3, Android, and HTML; prior link to Dev_183 (N=3, w=0.75)."
+},
+{
+"developer_id": "Dev_178",
+"reason": "Covers MUST Cloud and AWS; adds SHOULD Artificial Intelligence, Mobile, AWS Step Functions, Android, and Python; prior link to Dev_655 (N=4, w=1.0)."
+},
+{
+"developer_id": "Dev_655",
+"reason": "Covers MUST Cloud, AWS, and Docker; adds SHOULD Artificial Intelligence, Mobile, AWS Step Functions, Amazon S3, and HTML; prior link to Dev_178 (N=4, w=1.0)."
+}
+],
+"must_coverage_summary": "Full MUST coverage: Cloud, AWS, and Docker.",
+"should_could_summary": "All 15 SHOULD requirements are covered, including Artificial Intelligence, Mobile, Web, AWS Step Functions, Amazon ECS, and Amazon S3. COULD coverage: 36/50.",
+"collaboration_summary": "Collaboration edges for 3/10 pairs; strongest: Dev_178–Dev_655 (N=4, w=1.0); Dev_183–Dev_486 (N=3, w=0.75).",
+"main_limitation": "Priority coverage is complete, but graph connectivity is sparse; COULD gaps include AWS Glue, Amazon Athena, and Amazon CloudFront."
+},
+{
+"project_id": "P4",
+"project_name": "P4",
+"team_size": 9,
+"recommended_team": [
+{
+"developer_id": "Dev_183",
+"reason": "Covers MUST Web and AWS; adds SHOULD Artificial Intelligence, Cloud, Android, Angular, and Java; prior link to Dev_486 (N=3, w=0.75)."
+},
+{
+"developer_id": "Dev_551",
+"reason": "Covers MUST Web and AWS; adds SHOULD Artificial Intelligence, Cloud, Android, Angular, and C; prior link to Dev_183 (N=1, w=0.25)."
+},
+{
+"developer_id": "Dev_178",
+"reason": "Covers MUST Web and AWS; adds SHOULD Artificial Intelligence, Cloud, Android, Firebase, and C."
+},
+{
+"developer_id": "Dev_486",
+"reason": "Covers MUST Web and AWS; adds SHOULD Artificial Intelligence, Cloud, Android, Angular, and C; prior link to Dev_183 (N=3, w=0.75)."
+},
+{
+"developer_id": "Dev_145",
+"reason": "Covers MUST Web and AWS; adds SHOULD Cloud, Mobile, Android, Angular, and C; prior link to Dev_205 (N=2, w=0.5)."
+},
+{
+"developer_id": "Dev_205",
+"reason": "Covers MUST Web and AWS; adds SHOULD Artificial Intelligence, Cloud, Android, Angular, and C; prior link to Dev_250 (N=4, w=1.0)."
+},
+{
+"developer_id": "Dev_250",
+"reason": "Covers MUST Web and AWS; adds SHOULD Artificial Intelligence, Cloud, Angular, Docker, and C; prior link to Dev_205 (N=4, w=1.0)."
+},
+{
+"developer_id": "Dev_202",
+"reason": "Covers MUST Web and AWS; adds SHOULD Cloud, Angular, Docker, and C; prior link to Dev_333 (N=4, w=1.0)."
+},
+{
+"developer_id": "Dev_333",
+"reason": "Covers MUST Web and AWS; adds SHOULD Artificial Intelligence, Cloud, Android, Angular, and Java; prior link to Dev_202 (N=4, w=1.0)."
+}
+],
+"must_coverage_summary": "Full MUST coverage: Web and AWS.",
+"should_could_summary": "All 17 SHOULD requirements are covered, including Artificial Intelligence, Cloud, Mobile, Android, Angular, and Docker. COULD coverage: 59/79.",
+"collaboration_summary": "Collaboration edges for 15/36 pairs; strongest: Dev_205–Dev_250 (N=4, w=1.0); Dev_202–Dev_333 (N=4, w=1.0).",
+"main_limitation": "No MUST/SHOULD gap; remaining COULD gaps include Desktop Standalone, E-commerce, and AWS Glue."
+},
+{
+"project_id": "P5",
+"project_name": "P5",
+"team_size": 4,
+"recommended_team": [
+{
+"developer_id": "Dev_145",
+"reason": "Covers MUST Web; adds SHOULD Cloud, Mobile, .NET, Android, and Python; prior link to Dev_81 (N=6, w=0.8)."
+},
+{
+"developer_id": "Dev_205",
+"reason": "Covers MUST Web; adds SHOULD Cloud, Mobile, .NET, Android, and Python; prior link to Dev_145 (N=2, w=0.5)."
+},
+{
+"developer_id": "Dev_202",
+"reason": "Covers MUST Web; adds SHOULD Cloud, Docker, and REST API; prior link to Dev_81 (N=4, w=1.0)."
+},
+{
+"developer_id": "Dev_81",
+"reason": "Covers MUST Web; adds SHOULD Cloud, .NET, and Docker; prior link to Dev_145 (N=6, w=0.8)."
+}
+],
+"must_coverage_summary": "Full MUST coverage: Web.",
+"should_could_summary": "All 8 SHOULD requirements are covered, including Cloud, Mobile, .NET, Android, Docker, and REST API. COULD coverage: 23/34.",
+"collaboration_summary": "Collaboration edges for 6/6 pairs; strongest: Dev_145–Dev_81 (N=6, w=0.8); Dev_202–Dev_81 (N=4, w=1.0).",
+"main_limitation": "No MUST/SHOULD gap; remaining COULD gaps include DVR, HMI, and Kafka."
+},
+{
+"project_id": "P6",
+"project_name": "P6",
+"team_size": 7,
+"recommended_team": [
+{
+"developer_id": "Dev_145",
+"reason": "Covers MUST Android and iOS; adds SHOULD Cloud, Mobile, .NET, AWS, and C; prior link to Dev_81 (N=6, w=0.8)."
+},
+{
+"developer_id": "Dev_205",
+"reason": "Covers MUST Android and iOS; adds SHOULD Cloud, Mobile, .NET, AWS, and C; prior link to Dev_145 (N=2, w=0.5)."
+},
+{
+"developer_id": "Dev_202",
+"reason": "Adds SHOULD Cloud, Web, AWS, Angular, and C; prior link to Dev_81 (N=4, w=1.0)."
+},
+{
+"developer_id": "Dev_81",
+"reason": "Adds SHOULD Cloud, Web, .NET, AWS, and C; prior link to Dev_145 (N=6, w=0.8)."
+},
+{
+"developer_id": "Dev_183",
+"reason": "Covers MUST Android and iOS; adds SHOULD Cloud, Mobile, .NET, AWS, and Java; prior link to Dev_486 (N=3, w=0.75)."
+},
+{
+"developer_id": "Dev_486",
+"reason": "Covers MUST Android; adds SHOULD Cloud, Mobile, .NET, AWS, and C; prior link to Dev_183 (N=3, w=0.75)."
+},
+{
+"developer_id": "Dev_551",
+"reason": "Covers MUST Android and iOS; adds SHOULD Cloud, Mobile, AWS, Angular, and C; prior link to Dev_183 (N=1, w=0.25)."
+}
+],
+"must_coverage_summary": "Full MUST coverage: Android and iOS.",
+"should_could_summary": "All 19 SHOULD requirements are covered, including Cloud, Mobile, Web, .NET, AWS, and Angular. COULD coverage: 28/43.",
+"collaboration_summary": "Collaboration edges for 13/21 pairs; strongest: Dev_145–Dev_81 (N=6, w=0.8); Dev_202–Dev_81 (N=4, w=1.0).",
+"main_limitation": "No MUST/SHOULD gap; remaining COULD gaps include Embedded Systems, AWS Glue, and Amazon ECS."
+},
+{
+"project_id": "P7",
+"project_name": "P7",
+"team_size": 5,
+"recommended_team": [
+{
+"developer_id": "Dev_354",
+"reason": "Covers MUST Web; adds SHOULD Artificial Intelligence, Cloud, AWS, Android, and CSS; prior link to Dev_326 (N=2, w=0.5)."
+},
+{
+"developer_id": "Dev_326",
+"reason": "Covers MUST Web; adds SHOULD Artificial Intelligence, Cloud, AWS, ChromaDB, and CSS; prior link to Dev_354 (N=2, w=0.5)."
+},
+{
+"developer_id": "Dev_183",
+"reason": "Covers MUST Web; adds SHOULD Artificial Intelligence, Cloud, AWS, Android, and CSS; prior link to Dev_354 (N=1, w=0.25)."
+},
+{
+"developer_id": "Dev_479",
+"reason": "Covers MUST Web; adds SHOULD Artificial Intelligence, Cloud, AWS, Android, and CSS; prior link to Dev_354 (N=2, w=0.5)."
+},
+{
+"developer_id": "Dev_465",
+"reason": "Covers MUST Web; adds SHOULD Artificial Intelligence, Hardware, AWS, Android, and Python; prior link to Dev_479 (N=2, w=0.5)."
+}
+],
+"must_coverage_summary": "Full MUST coverage: Web.",
+"should_could_summary": "All 29 SHOULD requirements are covered, including Artificial Intelligence, Cloud, Hardware, Mobile, AWS, and Android. COULD coverage: 37/40.",
+"collaboration_summary": "Collaboration edges for 4/10 pairs; strongest: Dev_354–Dev_326 (N=2, w=0.5); Dev_354–Dev_479 (N=2, w=0.5).",
+"main_limitation": "No MUST/SHOULD gap; remaining COULD gaps include PLC, Vue.js, and WMI."
+},
+{
+"project_id": "P8",
+"project_name": "P8",
+"team_size": 5,
+"recommended_team": [
+{
+"developer_id": "Dev_145",
+"reason": "Covers MUST Web and AWS; adds SHOULD Cloud, Mobile, Android, Angular, and C; prior link to Dev_81 (N=6, w=0.8)."
+},
+{
+"developer_id": "Dev_205",
+"reason": "Covers MUST Web and AWS; adds SHOULD Cloud, Mobile, Android, Angular, and C; prior link to Dev_145 (N=2, w=0.5)."
+},
+{
+"developer_id": "Dev_202",
+"reason": "Covers MUST Web and AWS; adds SHOULD Cloud, Angular, Docker, and C; prior link to Dev_81 (N=4, w=1.0)."
+},
+{
+"developer_id": "Dev_81",
+"reason": "Covers MUST Web and AWS; adds SHOULD Cloud, Angular, Docker, and C; prior link to Dev_145 (N=6, w=0.8)."
+},
+{
+"developer_id": "Dev_333",
+"reason": "Covers MUST Web and AWS; adds SHOULD Cloud, Mobile, Android, Angular, and CSS; prior link to Dev_202 (N=4, w=1.0)."
+}
+],
+"must_coverage_summary": "Full MUST coverage: Web and AWS.",
+"should_could_summary": "All 18 SHOULD requirements are covered, including Cloud, Mobile, Android, Angular, Docker, and Node.js. COULD coverage: 17/32.",
+"collaboration_summary": "Collaboration edges for 7/10 pairs; strongest: Dev_145–Dev_81 (N=6, w=0.8); Dev_202–Dev_81 (N=4, w=1.0).",
+"main_limitation": "No MUST/SHOULD gap; remaining COULD gaps include SCADA, Amazon Cognito, and Amazon DynamoDB."
+},
+{
+"project_id": "P9",
+"project_name": "P9",
+"team_size": 6,
+"recommended_team": [
+{
+"developer_id": "Dev_145",
+"reason": "Adds SHOULD Mobile, Docker, REST API, and Python; prior link to Dev_81 (N=6, w=0.8)."
+},
+{
+"developer_id": "Dev_205",
+"reason": "Adds SHOULD Mobile, Docker, REST API, and Python; prior link to Dev_145 (N=2, w=0.5)."
+},
+{
+"developer_id": "Dev_202",
+"reason": "Adds SHOULD Docker and REST API; prior link to Dev_81 (N=4, w=1.0)."
+},
+{
+"developer_id": "Dev_81",
+"reason": "Adds SHOULD Docker and REST API; prior link to Dev_145 (N=6, w=0.8)."
+},
+{
+"developer_id": "Dev_183",
+"reason": "Adds SHOULD Mobile, Docker, REST API, and Python; prior link to Dev_486 (N=3, w=0.75)."
+},
+{
+"developer_id": "Dev_486",
+"reason": "Adds SHOULD Mobile, Docker, REST API, and Python; prior link to Dev_183 (N=3, w=0.75)."
+}
+],
+"must_coverage_summary": "No MUST requirements are defined.",
+"should_could_summary": "All 5 SHOULD requirements are covered, including Mobile, Docker, REST API, Windows, and Python. COULD coverage: 43/71.",
+"collaboration_summary": "Collaboration edges for 11/15 pairs; strongest: Dev_145–Dev_81 (N=6, w=0.8); Dev_202–Dev_81 (N=4, w=1.0).",
+"main_limitation": "No MUST/SHOULD gap; remaining COULD gaps include Desktop Standalone, Embedded Systems, and Extended Reality."
+}
+]
+}

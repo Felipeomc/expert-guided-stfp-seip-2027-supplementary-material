@@ -1,0 +1,585 @@
+{
+model_reasoning_summary Each project was evaluated independently. I prioritized complete MUST coverage, then broad joint SHOULD coverage, then complementary COULD coverage, while favoring dense prior-collaboration evidence when technical coverage was not harmed. I used only anonymized profiles from base_final.json and favored contractual Dev Team profiles because the required technical coverage could be achieved without relying on Product Owner or Scrum Master profiles. No cross-project exclusivity or availability constraint was provided, so the same developer may be recommended for more than one project.,
+recommendations [
+{
+project_id P1,
+project_name P1,
+team_size 9,
+recommended_team [
+{
+developer_id Dev_178,
+reason Covers MUST Mobile, Web; adds SHOULD Artificial Intelligence, Cloud, IoT, AWS, Android (+7 more); adds team-distinct COULD FFmpeg, Firebase, LLaMA (+9 more); prior-collaboration edges with 88 teammates.
+},
+{
+developer_id Dev_655,
+reason Covers MUST Mobile, Web; adds SHOULD Artificial Intelligence, Cloud, IoT, AWS, Docker (+7 more); adds team-distinct COULD Amazon API Gateway, Amazon S3, Windows Service (+1 more); prior-collaboration edges with 88 teammates.
+},
+{
+developer_id Dev_636,
+reason Covers MUST Mobile, Web; adds SHOULD Artificial Intelligence, Cloud, IoT, AWS, Docker (+4 more); adds team-distinct COULD Chart.js, OpenCV, PostgreSQL (+7 more); prior-collaboration edges with 88 teammates.
+},
+{
+developer_id Dev_447,
+reason Covers MUST Mobile, Web; adds SHOULD Artificial Intelligence, AWS, Android, Windows, iOS; adds team-distinct COULD MongoDB; prior-collaboration edges with 88 teammates.
+},
+{
+developer_id Dev_27,
+reason Covers MUST Mobile, Web; adds SHOULD Python; prior-collaboration edges with 88 teammates.
+},
+{
+developer_id Dev_482,
+reason Covers MUST Mobile, Web; adds SHOULD Android, Docker, iOS; adds team-distinct COULD PLC; prior-collaboration edges with 88 teammates.
+},
+{
+developer_id Dev_363,
+reason Covers MUST Mobile, Web; adds SHOULD Cloud, AWS, Android; adds team-distinct COULD HTTP; prior-collaboration edges with 88 teammates.
+},
+{
+developer_id Dev_435,
+reason Covers MUST Mobile, Web; adds SHOULD Cloud, IoT, AWS, Android, Docker (+3 more); adds team-distinct COULD Jetpack Compose, Kafka, MySQL; prior-collaboration edges with 88 teammates.
+},
+{
+developer_id Dev_578,
+reason Covers MUST Mobile, Web; adds SHOULD Artificial Intelligence, Cloud, Android, Docker, iOS; adds team-distinct COULD Go; prior-collaboration edges with 88 teammates.
+}
+],
+must_coverage_summary All MUST requirements are covered Mobile, Web.,
+should_could_summary All 13 SHOULD requirements are covered, including Artificial Intelligence, Cloud, IoT, AWS, Android, Docker, Google Gemini, Raspberry Pi (+5 more). COULD coverage is 5965, with examples such as .NET, AWS IoT Core, AWS Lambda, AWS Step Functions, Amazon API Gateway, Amazon Lex, Amazon S3, Angular (+51 more).,
+collaboration_summary 3636 team pairings have prior-collaboration edges. The strongest recorded tie is Dev_27–Dev_363 (N=24).,
+main_limitation Lower-priority COULD gaps remain Digital TV, Hardware, Chrome OS, Ginga, WMI, Lua.
+},
+{
+project_id P10,
+project_name P10,
+team_size 8,
+recommended_team [
+{
+developer_id Dev_183,
+reason Covers MUST Web; adds SHOULD Snowflake, Artificial Intelligence, Cloud, Hardware, Mobile (+20 more); adds team-distinct COULD AWS Step Functions, Amazon API Gateway, ESCPOS (+3 more); prior-collaboration edges with 77 teammates.
+},
+{
+developer_id Dev_354,
+reason Covers MUST Web; adds SHOULD AWS Glue, Artificial Intelligence, Cloud, Hardware, AWS (+17 more); adds team-distinct COULD ChromaDB, Claude, Django (+12 more); prior-collaboration edges with 57 teammates.
+},
+{
+developer_id Dev_27,
+reason Covers MUST Web; adds SHOULD Mobile, Python; prior-collaboration edges with 77 teammates.
+},
+{
+developer_id Dev_615,
+reason Covers MUST Web; adds SHOULD Artificial Intelligence, Cloud, Mobile, AWS, Angular (+9 more); adds team-distinct COULD Azure OpenAI, Node.js, ThingsBoard (+1 more); prior-collaboration edges with 77 teammates.
+},
+{
+developer_id Dev_551,
+reason Covers MUST Web; adds SHOULD Artificial Intelligence, Cloud, Mobile, AWS, Android (+10 more); broadens COULD coverage with AWS Lambda, Amazon DynamoDB, Azure Document Intelligence (+14 more); prior-collaboration edges with 77 teammates.
+},
+{
+developer_id Dev_532,
+reason Covers MUST Web; adds SHOULD Artificial Intelligence, Cloud, Mobile, AWS, Docker (+6 more); adds team-distinct COULD JavaScript; prior-collaboration edges with 77 teammates.
+},
+{
+developer_id Dev_482,
+reason Covers MUST Web; adds SHOULD Mobile, Android, Docker, iOS; adds team-distinct COULD PLC; prior-collaboration edges with 67 teammates.
+},
+{
+developer_id Dev_486,
+reason Covers MUST Web; adds SHOULD Artificial Intelligence, Cloud, Mobile, AWS, Amazon Bedrock (+13 more); adds team-distinct COULD AWS Textract, Amazon S3, Amazon SQS; prior-collaboration edges with 67 teammates.
+}
+],
+must_coverage_summary All MUST requirements are covered Web.,
+should_could_summary All 27 SHOULD requirements are covered, including Artificial Intelligence, Cloud, Hardware, Mobile, AWS, AWS Glue, Amazon Bedrock, Amazon Kendra (+19 more). COULD coverage is 6272, with examples such as IoT, .NET, AWS Lambda, AWS Step Functions, AWS Textract, Amazon API Gateway, Amazon DynamoDB, Amazon S3 (+54 more).,
+collaboration_summary 2628 team pairings have prior-collaboration edges. The strongest recorded tie is Dev_27–Dev_482 (N=23).,
+main_limitation Lower-priority COULD gaps remain FFmpeg, Langflow, Metabase, Microsoft SharePoint, Raspberry Pi, Stripe (+4 more). Collaboration evidence is also absent for 2 of 28 pairings.
+},
+{
+project_id P11,
+project_name P11,
+team_size 9,
+recommended_team [
+{
+developer_id Dev_250,
+reason Adds SHOULD Cloud, Web, Docker, C, Java; adds team-distinct COULD PLC, Unity; prior-collaboration edges with 88 teammates.
+},
+{
+developer_id Dev_205,
+reason Adds SHOULD Cloud, Web, Docker, C, Java; adds team-distinct COULD ASP.NET Core; prior-collaboration edges with 88 teammates.
+},
+{
+developer_id Dev_154,
+reason Adds SHOULD Cloud, Web, Docker, C; broadens COULD coverage with Artificial Intelligence, Hardware, Mobile (+15 more); prior-collaboration edges with 88 teammates.
+},
+{
+developer_id Dev_349,
+reason Adds SHOULD C; adds team-distinct COULD Embedded Systems; prior-collaboration edges with 88 teammates.
+},
+{
+developer_id Dev_362,
+reason Adds SHOULD Web, Docker; broadens COULD coverage with Angular, Linux, MongoDB (+5 more); prior-collaboration edges with 88 teammates.
+},
+{
+developer_id Dev_398,
+reason Adds SHOULD Cloud, Docker, C, Java; adds team-distinct COULD IoT; prior-collaboration edges with 88 teammates.
+},
+{
+developer_id Dev_202,
+reason Adds SHOULD Cloud, Web, Docker, C, Java; adds team-distinct COULD Bash; prior-collaboration edges with 88 teammates.
+},
+{
+developer_id Dev_44,
+reason Adds SHOULD Web, Docker, Java; broadens COULD coverage with Mobile, Android, GPIO (+7 more); prior-collaboration edges with 88 teammates.
+},
+{
+developer_id Dev_145,
+reason Adds SHOULD Cloud, Web, Docker, C, Java; adds team-distinct COULD UPnP, Wi-Fi; prior-collaboration edges with 88 teammates.
+}
+],
+must_coverage_summary No MUST requirements were defined for this project.,
+should_could_summary All 5 SHOULD requirements are covered, including Cloud, Web, Docker, C, Java. COULD coverage is 4156, with examples such as Artificial Intelligence, Embedded Systems, Hardware, IoT, Mobile, .NET, ASP.NET Core, AWS (+33 more).,
+collaboration_summary 3636 team pairings have prior-collaboration edges. The strongest recorded tie is Dev_250–Dev_205 (N=4).,
+main_limitation Lower-priority COULD gaps remain Extended Reality, EasyOCR, FastAPI, G-code, Klipper, Maven (+9 more).
+},
+{
+project_id P12,
+project_name P12,
+team_size 4,
+recommended_team [
+{
+developer_id Dev_335,
+reason Adds SHOULD Unity, iOS, Bash, CSS, Cloud (+4 more); adds team-distinct COULD Extended Reality, NumPy, OpenCV (+5 more); prior-collaboration edges with 33 teammates.
+},
+{
+developer_id Dev_370,
+reason Adds SHOULD Cloud, Embedded Systems, Docker, C; adds team-distinct COULD HTTP, OPC UA, STM32; prior-collaboration edges with 33 teammates.
+},
+{
+developer_id Dev_316,
+reason Adds SHOULD Embedded Systems, Docker, C, Python; prior-collaboration edges with 33 teammates.
+},
+{
+developer_id Dev_398,
+reason Adds SHOULD Cloud, Docker, C, Python; adds team-distinct COULD Raspberry Pi; prior-collaboration edges with 33 teammates.
+}
+],
+must_coverage_summary No MUST requirements were defined for this project.,
+should_could_summary All 9 SHOULD requirements are covered, including Cloud, Embedded Systems, Docker, Unity, iOS, Bash, C, CSS (+1 more). COULD coverage is 2528, with examples such as Extended Reality, IoT, Web, GPIO, HTTP, LLaMA, LangChain, Linux (+17 more).,
+collaboration_summary 66 team pairings have prior-collaboration edges. The strongest recorded tie is Dev_370–Dev_316 (N=7).,
+main_limitation Lower-priority COULD gaps remain G-code, Klipper, Moonraker.
+},
+{
+project_id P13,
+project_name P13,
+team_size 4,
+recommended_team [
+{
+developer_id Dev_145,
+reason Covers MUST Hardware, C, Python; adds SHOULD C++, Web, Linux; adds team-distinct COULD iOS; prior-collaboration edges with 33 teammates.
+},
+{
+developer_id Dev_688,
+reason Covers MUST NumPy, C, Python; adds SHOULD Web; prior-collaboration edges with 33 teammates.
+},
+{
+developer_id Dev_81,
+reason Covers MUST Hardware, C; adds SHOULD Web, Linux; prior-collaboration edges with 33 teammates.
+},
+{
+developer_id Dev_202,
+reason Covers MUST Hardware, C; adds SHOULD Web, Linux; adds team-distinct COULD Bash; prior-collaboration edges with 33 teammates.
+}
+],
+must_coverage_summary All MUST requirements are covered Hardware, NumPy, C, Python.,
+should_could_summary All 3 SHOULD requirements are covered, including Web, Linux, C++. COULD coverage is 58, with examples such as Windows, iOS, Bash, CSS, HTML.,
+collaboration_summary 66 team pairings have prior-collaboration edges. The strongest recorded tie is Dev_145–Dev_81 (N=6).,
+main_limitation Lower-priority COULD gaps remain HMI, PyTorch, MATLAB.
+},
+{
+project_id P14,
+project_name P14,
+team_size 4,
+recommended_team [
+{
+developer_id Dev_250,
+reason Covers MUST Web, Angular, Progressive Web App (PWA), CSS; adds SHOULD Flask, Docker, Java, JavaScript; adds team-distinct COULD Metabase, NestJS, Unity; prior-collaboration edges with 33 teammates.
+},
+{
+developer_id Dev_145,
+reason Covers MUST Web, Angular, CSS; adds SHOULD Docker, Java; adds team-distinct COULD MQTT, UPnP, Wi-Fi (+3 more); prior-collaboration edges with 33 teammates.
+},
+{
+developer_id Dev_398,
+reason Covers MUST Angular; adds SHOULD Docker, Java, JavaScript; adds team-distinct COULD LLaMA, LangChain, Langflow (+1 more); prior-collaboration edges with 33 teammates.
+},
+{
+developer_id Dev_544,
+reason Covers MUST Web, Progressive Web App (PWA); adds team-distinct COULD EJS; prior-collaboration edges with 33 teammates.
+}
+],
+must_coverage_summary All MUST requirements are covered Web, Angular, Progressive Web App (PWA), CSS.,
+should_could_summary All 4 SHOULD requirements are covered, including Docker, Flask, Java, JavaScript. COULD coverage is 3145, with examples such as Artificial Intelligence, Hardware, Mobile, AWS, Android, EJS, HTTP, JWT (+23 more).,
+collaboration_summary 66 team pairings have prior-collaboration edges. The strongest recorded tie is Dev_145–Dev_544 (N=4).,
+main_limitation Lower-priority COULD gaps remain GenieACS, Google Maps, Ionic, Leaflet, Next.js, OpenAI API (+8 more).
+},
+{
+project_id P15,
+project_name P15,
+team_size 5,
+recommended_team [
+{
+developer_id Dev_398,
+reason Adds SHOULD IoT, SCADA, Docker, Linux, Artificial Intelligence (+10 more); adds team-distinct COULD LLaMA, LangChain, Langflow (+10 more); prior-collaboration edges with 34 teammates.
+},
+{
+developer_id Dev_363,
+reason Adds SHOULD Cloud, Web, AWS, Android, HTML; adds team-distinct COULD HTTP; prior-collaboration edges with 44 teammates.
+},
+{
+developer_id Dev_500,
+reason Adds SHOULD Artificial Intelligence, Web, AWS; adds team-distinct COULD ThingsBoard; prior-collaboration edges with 44 teammates.
+},
+{
+developer_id Dev_582,
+reason Adds SHOULD MQTT, MongoDB, React, Kotlin, TypeScript (+11 more); adds team-distinct COULD Epson SDK, Firebase, JWT (+6 more); prior-collaboration edges with 34 teammates.
+},
+{
+developer_id Dev_544,
+reason Adds SHOULD Web, Android, HTML, Python; adds team-distinct COULD EJS; prior-collaboration edges with 44 teammates.
+}
+],
+must_coverage_summary No MUST requirements were defined for this project.,
+should_could_summary All 23 SHOULD requirements are covered, including Artificial Intelligence, Cloud, Hardware, IoT, SCADA, Web, AWS, Android (+15 more). COULD coverage is 2831, with examples such as Mobile, EJS, Epson SDK, Firebase, HTTP, JWT, Jetpack Compose, Kafka (+20 more).,
+collaboration_summary 910 team pairings have prior-collaboration edges. The strongest recorded tie is Dev_363–Dev_500 (N=23).,
+main_limitation Lower-priority COULD gaps remain NestJS, Pandas, CSS. Collaboration evidence is also absent for 1 of 10 pairings.
+},
+{
+project_id P16,
+project_name P16,
+team_size 9,
+recommended_team [
+{
+developer_id Dev_183,
+reason Adds SHOULD Cloud, Mobile, Web, AWS, AWS Lambda (+6 more); adds team-distinct COULD PCI, C++; prior-collaboration edges with 88 teammates.
+},
+{
+developer_id Dev_27,
+reason Adds SHOULD Mobile, Web; prior-collaboration edges with 88 teammates.
+},
+{
+developer_id Dev_363,
+reason Adds SHOULD Cloud, Mobile, Web, AWS, AWS Lambda (+1 more); prior-collaboration edges with 88 teammates.
+},
+{
+developer_id Dev_500,
+reason Adds SHOULD Mobile, Web, AWS; prior-collaboration edges with 88 teammates.
+},
+{
+developer_id Dev_482,
+reason Adds SHOULD Mobile, Web, Docker; prior-collaboration edges with 88 teammates.
+},
+{
+developer_id Dev_679,
+reason Adds SHOULD JavaScript, Cloud, Mobile, Web, AWS (+6 more); adds team-distinct COULD Django, Flask, NestJS (+5 more); prior-collaboration edges with 88 teammates.
+},
+{
+developer_id Dev_181,
+reason Adds SHOULD Cloud, Mobile, Web, AWS, AWS Lambda (+5 more); adds team-distinct COULD Metabase, RabbitMQ, Redis (+1 more); prior-collaboration edges with 88 teammates.
+},
+{
+developer_id Dev_211,
+reason Adds SHOULD Cloud, Web, AWS, Angular, Docker (+2 more); adds team-distinct COULD IoT, JWT, Puppet (+1 more); prior-collaboration edges with 88 teammates.
+},
+{
+developer_id Dev_520,
+reason Adds SHOULD Web, AWS, Docker, MySQL, SQL; adds team-distinct COULD Node.js; prior-collaboration edges with 88 teammates.
+}
+],
+must_coverage_summary No MUST requirements were defined for this project.,
+should_could_summary All 12 SHOULD requirements are covered, including Cloud, Mobile, Web, AWS, AWS Lambda, Angular, Docker, MySQL (+4 more). COULD coverage is 4557, with examples such as Artificial Intelligence, IoT, .NET, Amazon DynamoDB, Android, Django, Flask, HTTP (+37 more).,
+collaboration_summary 3636 team pairings have prior-collaboration edges. The strongest recorded tie is Dev_27–Dev_363 (N=24).,
+main_limitation Lower-priority COULD gaps remain H2, HMI, Hugging Face Transformers, Ionic, Kafka, Mistral (+6 more).
+},
+{
+project_id P2,
+project_name P2,
+team_size 8,
+recommended_team [
+{
+developer_id Dev_169,
+reason Adds SHOULD Artificial Intelligence, Cloud, Embedded Systems, IoT, Web (+13 more); adds team-distinct COULD PyMuPDF, PySpark; prior-collaboration edges with 67 teammates.
+},
+{
+developer_id Dev_479,
+reason Adds SHOULD Artificial Intelligence, Cloud, IoT, Web, AWS (+11 more); adds team-distinct COULD Ionic, OAuth, Progressive Web App (PWA) (+5 more); prior-collaboration edges with 77 teammates.
+},
+{
+developer_id Dev_177,
+reason Adds SHOULD Cloud, Embedded Systems, IoT, Web, Docker (+11 more); adds team-distinct COULD H2, MySQL, Rust; prior-collaboration edges with 67 teammates.
+},
+{
+developer_id Dev_354,
+reason Adds SHOULD Artificial Intelligence, Cloud, Web, AWS, Docker (+8 more); adds team-distinct COULD Redis; prior-collaboration edges with 77 teammates.
+},
+{
+developer_id Dev_676,
+reason Adds SHOULD Artificial Intelligence, Cloud, Embedded Systems, IoT, Web (+8 more); adds team-distinct COULD Amazon DynamoDB; prior-collaboration edges with 67 teammates.
+},
+{
+developer_id Dev_545,
+reason Adds SHOULD Embedded Systems, IoT, Web, AWS, Linux (+10 more); adds team-distinct COULD Maven, Mosquitto, JavaScript; prior-collaboration edges with 57 teammates.
+},
+{
+developer_id Dev_525,
+reason Adds SHOULD Artificial Intelligence, Web, AWS, TensorFlow, C (+2 more); prior-collaboration edges with 57 teammates.
+},
+{
+developer_id Dev_165,
+reason Adds SHOULD Artificial Intelligence, Web, AWS, Linux, REST API (+7 more); adds team-distinct COULD Extended Reality, HTTP, NRSDK; prior-collaboration edges with 47 teammates.
+}
+],
+must_coverage_summary No MUST requirements were defined for this project.,
+should_could_summary All 20 SHOULD requirements are covered, including Artificial Intelligence, Cloud, Embedded Systems, IoT, Web, AWS, Docker, FastAPI (+12 more). COULD coverage is 5457, with examples such as Extended Reality, Hardware, Mobile, .NET, Amazon DynamoDB, Android, Angular, Bluetooth (+46 more).,
+collaboration_summary 2328 team pairings have prior-collaboration edges. The strongest recorded tie is Dev_479–Dev_165 (N=3).,
+main_limitation Lower-priority COULD gaps remain SCADA, MLflow, Mistral. Collaboration evidence is also absent for 5 of 28 pairings.
+},
+{
+project_id P3,
+project_name P3,
+team_size 5,
+recommended_team [
+{
+developer_id Dev_538,
+reason Covers MUST Cloud, AWS, Docker; adds SHOULD AWS Step Functions, Amazon ECS, Amazon S3, PySpark, Artificial Intelligence (+9 more); adds team-distinct COULD Amazon CloudWatch, FastAPI, Firebase (+2 more); prior-collaboration edges with 44 teammates.
+},
+{
+developer_id Dev_351,
+reason Covers MUST Docker; adds SHOULD Artificial Intelligence, Mobile, Web, Android, Windows (+4 more); adds team-distinct COULD .NET, Java; prior-collaboration edges with 44 teammates.
+},
+{
+developer_id Dev_473,
+reason Covers MUST Cloud, AWS, Docker; adds SHOULD Kubernetes, Windows, Python; adds team-distinct COULD scikit-learn; prior-collaboration edges with 44 teammates.
+},
+{
+developer_id Dev_154,
+reason Covers MUST Cloud, AWS, Docker; adds SHOULD Artificial Intelligence, Mobile, Web, Android, Kubernetes (+5 more); adds team-distinct COULD Hardware, HTTP, SQLAlchemy (+1 more); prior-collaboration edges with 44 teammates.
+},
+{
+developer_id Dev_457,
+reason Covers MUST AWS, Docker; adds SHOULD Artificial Intelligence, Mobile, Redis, Windows, Python; adds team-distinct COULD IoT, Angular, Linux; prior-collaboration edges with 44 teammates.
+}
+],
+must_coverage_summary All MUST requirements are covered Cloud, AWS, Docker.,
+should_could_summary All 15 SHOULD requirements are covered, including Artificial Intelligence, Mobile, Web, AWS Step Functions, Amazon ECS, Amazon S3, Android, Kubernetes (+7 more). COULD coverage is 3050, with examples such as Hardware, IoT, .NET, AWS Lambda, Amazon CloudWatch, Amazon DynamoDB, Angular, FastAPI (+22 more).,
+collaboration_summary 1010 team pairings have prior-collaboration edges. The strongest recorded tie is Dev_538–Dev_351 (N=7).,
+main_limitation Lower-priority COULD gaps remain AWS Glue, Amazon Athena, Amazon CloudFront, EJS, Google Gemini, Google Maps (+14 more).
+},
+{
+project_id P4,
+project_name P4,
+team_size 9,
+recommended_team [
+{
+developer_id Dev_183,
+reason Covers MUST Web, AWS; adds SHOULD Firebase, Artificial Intelligence, Cloud, Mobile, Android (+11 more); adds team-distinct COULD Amazon Kendra, Liquibase, OpenAI API (+4 more); prior-collaboration edges with 88 teammates.
+},
+{
+developer_id Dev_544,
+reason Covers MUST Web; adds SHOULD Mobile, Android, Windows, Python; adds team-distinct COULD EJS, PowerShell; prior-collaboration edges with 88 teammates.
+},
+{
+developer_id Dev_679,
+reason Covers MUST Web, AWS; adds SHOULD Artificial Intelligence, Cloud, Mobile, Angular, Docker (+5 more); adds team-distinct COULD Django, Flask, Next.js (+8 more); prior-collaboration edges with 88 teammates.
+},
+{
+developer_id Dev_181,
+reason Covers MUST Web, AWS; adds SHOULD Cloud, Mobile, Android, Angular, Docker (+6 more); adds team-distinct COULD Raspberry Pi, Redis, Stripe (+1 more); prior-collaboration edges with 88 teammates.
+},
+{
+developer_id Dev_211,
+reason Covers MUST Web, AWS; adds SHOULD Artificial Intelligence, Cloud, Angular, Docker, LLaMA (+7 more); adds team-distinct COULD Desktop Standalone, E-commerce, JWT; prior-collaboration edges with 88 teammates.
+},
+{
+developer_id Dev_226,
+reason Covers MUST Web, AWS; adds SHOULD Cloud, Mobile, Android, Angular, Docker (+7 more); adds team-distinct COULD Google Maps, Hugging Face Transformers, Go; prior-collaboration edges with 88 teammates.
+},
+{
+developer_id Dev_516,
+reason Covers MUST Web, AWS; adds SHOULD Cloud, Mobile, Android, Docker, iOS; adds team-distinct COULD DVR; prior-collaboration edges with 88 teammates.
+},
+{
+developer_id Dev_486,
+reason Covers MUST Web, AWS; adds SHOULD Artificial Intelligence, Cloud, Mobile, Android, Angular (+8 more); adds team-distinct COULD Amazon Bedrock, Windows Service; prior-collaboration edges with 88 teammates.
+},
+{
+developer_id Dev_543,
+reason Covers MUST Web; adds SHOULD Artificial Intelligence, Android, Docker, iOS; adds team-distinct COULD Google Document AI; prior-collaboration edges with 88 teammates.
+}
+],
+must_coverage_summary All MUST requirements are covered Web, AWS.,
+should_could_summary All 17 SHOULD requirements are covered, including Artificial Intelligence, Cloud, Mobile, Android, Angular, Docker, Firebase, LLaMA (+9 more). COULD coverage is 6179, with examples such as Desktop Standalone, E-commerce, Hardware, .NET, AWS Lambda, Amazon Bedrock, Amazon DynamoDB, Amazon Kendra (+53 more).,
+collaboration_summary 3636 team pairings have prior-collaboration edges. The strongest recorded tie is Dev_544–Dev_516 (N=20).,
+main_limitation Lower-priority COULD gaps remain Embedded Systems, AWS Glue, AWS Secrets Manager, ChromaDB, Claude, FastAPI (+12 more).
+},
+{
+project_id P5,
+project_name P5,
+team_size 4,
+recommended_team [
+{
+developer_id Dev_351,
+reason Covers MUST Web; adds SHOULD REST API, Python, Mobile, .NET, Android (+2 more); adds team-distinct COULD Bluetooth, MySQL, NFC (+12 more); prior-collaboration edges with 33 teammates.
+},
+{
+developer_id Dev_516,
+reason Covers MUST Web; adds SHOULD Cloud, Mobile, .NET, Android, Docker (+1 more); adds team-distinct COULD DVR, Okta; prior-collaboration edges with 33 teammates.
+},
+{
+developer_id Dev_482,
+reason Covers MUST Web; adds SHOULD Mobile, Android, Docker, iOS; adds team-distinct COULD PLC; prior-collaboration edges with 33 teammates.
+},
+{
+developer_id Dev_447,
+reason Covers MUST Web; adds SHOULD Mobile, Android, iOS; adds team-distinct COULD Linux; prior-collaboration edges with 33 teammates.
+}
+],
+must_coverage_summary All MUST requirements are covered Web.,
+should_could_summary All 8 SHOULD requirements are covered, including Cloud, Mobile, .NET, Android, Docker, REST API, iOS, Python. COULD coverage is 2434, with examples such as Artificial Intelligence, AWS, Bluetooth, DVR, Linux, MySQL, NFC, Okta (+16 more).,
+collaboration_summary 66 team pairings have prior-collaboration edges. The strongest recorded tie is Dev_516–Dev_482 (N=20).,
+main_limitation Lower-priority COULD gaps remain Hardware, HMI, Kafka, Load Cells, MQTT, Modbus (+4 more).
+},
+{
+project_id P6,
+project_name P6,
+team_size 7,
+recommended_team [
+{
+developer_id Dev_490,
+reason Covers MUST Android, iOS; adds SHOULD Cloud, Mobile, Web, .NET, AWS (+12 more); adds team-distinct COULD Embedded Systems, Google Maps, Maven (+3 more); prior-collaboration edges with 66 teammates.
+},
+{
+developer_id Dev_311,
+reason Covers MUST Android, iOS; adds SHOULD Mobile, Web, Docker, Python, TypeScript; adds team-distinct COULD Artificial Intelligence, Linux, React Native; prior-collaboration edges with 66 teammates.
+},
+{
+developer_id Dev_494,
+reason Covers MUST Android, iOS; adds SHOULD React, Spring Boot; prior-collaboration edges with 66 teammates.
+},
+{
+developer_id Dev_174,
+reason Covers MUST Android, iOS; adds SHOULD Cloud, Mobile, Web, Angular, MQTT (+3 more); adds team-distinct COULD REST API; prior-collaboration edges with 56 teammates.
+},
+{
+developer_id Dev_480,
+reason Covers MUST Android, iOS; adds SHOULD Mobile, Web, .NET, Angular, HTTP (+7 more); adds team-distinct COULD Redis; prior-collaboration edges with 66 teammates.
+},
+{
+developer_id Dev_656,
+reason Adds SHOULD Cloud, Mobile, Web, AWS, Angular (+3 more); adds team-distinct COULD HTML; prior-collaboration edges with 56 teammates.
+},
+{
+developer_id Dev_637,
+reason Covers MUST Android, iOS; adds SHOULD Mobile, Web, AWS, Angular, Docker (+5 more); adds team-distinct COULD Flask, JWT, Leaflet (+8 more); prior-collaboration edges with 46 teammates.
+}
+],
+must_coverage_summary All MUST requirements are covered Android, iOS.,
+should_could_summary All 19 SHOULD requirements are covered, including Cloud, Mobile, Web, .NET, AWS, Angular, Docker, HTTP (+11 more). COULD coverage is 3143, with examples such as Artificial Intelligence, Embedded Systems, Firebase, Flask, Google Maps, JWT, Leaflet, Linux (+23 more).,
+collaboration_summary 1921 team pairings have prior-collaboration edges. The strongest recorded tie is Dev_490–Dev_494 (N=6).,
+main_limitation Lower-priority COULD gaps remain Hardware, AWS Glue, AWS Step Functions, Amazon ECS, Amazon S3, FastAPI (+6 more). Collaboration evidence is also absent for 2 of 21 pairings.
+},
+{
+project_id P7,
+project_name P7,
+team_size 5,
+recommended_team [
+{
+developer_id Dev_354,
+reason Covers MUST Web; adds SHOULD Angular, Artificial Intelligence, Cloud, Hardware, AWS (+21 more); adds team-distinct COULD AWS Glue, Amazon Bedrock, Amazon Kendra (+13 more); prior-collaboration edges with 34 teammates.
+},
+{
+developer_id Dev_326,
+reason Covers MUST Web; adds SHOULD SAP, Artificial Intelligence, Cloud, Hardware, Mobile (+19 more); adds team-distinct COULD Embedded Systems, BeautifulSoup, Flask (+13 more); prior-collaboration edges with 44 teammates.
+},
+{
+developer_id Dev_27,
+reason Covers MUST Web; adds SHOULD Mobile, Python; prior-collaboration edges with 44 teammates.
+},
+{
+developer_id Dev_525,
+reason Covers MUST Web; adds SHOULD Artificial Intelligence, Mobile, AWS, LLaMA, Microsoft SQL Server (+9 more); adds team-distinct COULD PLC, Vue.js, WMI (+2 more); prior-collaboration edges with 44 teammates.
+},
+{
+developer_id Dev_363,
+reason Covers MUST Web; adds SHOULD Cloud, Mobile, AWS, Android, HTML; prior-collaboration edges with 34 teammates.
+}
+],
+must_coverage_summary All MUST requirements are covered Web.,
+should_could_summary All 29 SHOULD requirements are covered, including Artificial Intelligence, Cloud, Hardware, Mobile, AWS, Android, Angular, ChromaDB (+21 more). COULD coverage is 4040, with examples such as Embedded Systems, AWS Glue, Amazon Bedrock, Amazon Kendra, BeautifulSoup, Claude, Django, FastText (+32 more).,
+collaboration_summary 910 team pairings have prior-collaboration edges. The strongest recorded tie is Dev_27–Dev_363 (N=24).,
+main_limitation No technical requirement gap; 1 of 10 pairings lacks prior-collaboration evidence.
+},
+{
+project_id P8,
+project_name P8,
+team_size 5,
+recommended_team [
+{
+developer_id Dev_145,
+reason Covers MUST Web, AWS; adds SHOULD Mobile, Cloud, Android, Angular, Docker (+11 more); adds team-distinct COULD OAuth, Spring Security, Wi-Fi; prior-collaboration edges with 44 teammates.
+},
+{
+developer_id Dev_81,
+reason Covers MUST Web, AWS; adds SHOULD Cloud, Angular, Docker, Node.js, REST API (+10 more); adds team-distinct COULD MongoDB; prior-collaboration edges with 44 teammates.
+},
+{
+developer_id Dev_214,
+reason Covers MUST Web, AWS; adds SHOULD Cloud, Android, Angular, Docker, REST API (+4 more); adds team-distinct COULD Raspberry Pi, WebSocket, Windows Service (+1 more); prior-collaboration edges with 34 teammates.
+},
+{
+developer_id Dev_688,
+reason Covers MUST Web, AWS; adds SHOULD Angular, Docker, Node.js, REST API, React (+6 more); adds team-distinct COULD SCADA, NestJS, NumPy (+3 more); prior-collaboration edges with 34 teammates.
+},
+{
+developer_id Dev_543,
+reason Covers MUST Web; adds SHOULD Android, Docker, SAP; adds team-distinct COULD Amazon Polly, Falcon; prior-collaboration edges with 44 teammates.
+}
+],
+must_coverage_summary All MUST requirements are covered Web, AWS.,
+should_could_summary All 18 SHOULD requirements are covered, including Cloud, Mobile, Android, Angular, Docker, Node.js, REST API, React (+10 more). COULD coverage is 2732, with examples such as Hardware, SCADA, .NET, Amazon Polly, Falcon, HTTP, Linux, MQTT (+19 more).,
+collaboration_summary 910 team pairings have prior-collaboration edges. The strongest recorded tie is Dev_145–Dev_214 (N=8).,
+main_limitation Lower-priority COULD gaps remain Amazon Cognito, Amazon DynamoDB, Ionic, Unity, SCSS. Collaboration evidence is also absent for 1 of 10 pairings.
+},
+{
+project_id P9,
+project_name P9,
+team_size 6,
+recommended_team [
+{
+developer_id Dev_449,
+reason Adds SHOULD Mobile, Docker, REST API, Windows, Python; adds team-distinct COULD Desktop Standalone, Bluetooth Low Energy, KMDF (+8 more); prior-collaboration edges with 55 teammates.
+},
+{
+developer_id Dev_154,
+reason Adds SHOULD Mobile, Docker, REST API, Windows, Python; adds team-distinct COULD AWS Lambda, AWS Secrets Manager, Amazon DynamoDB (+2 more); prior-collaboration edges with 55 teammates.
+},
+{
+developer_id Dev_479,
+reason Adds SHOULD Docker, REST API, Windows, Python; adds team-distinct COULD Progressive Web App (PWA); prior-collaboration edges with 55 teammates.
+},
+{
+developer_id Dev_165,
+reason Adds SHOULD Mobile, REST API, Windows, Python; adds team-distinct COULD JWT, Spring Boot; prior-collaboration edges with 55 teammates.
+},
+{
+developer_id Dev_71,
+reason Adds SHOULD Mobile, Docker, REST API, Windows, Python; adds team-distinct COULD RabbitMQ, WebSocket, scikit-learn; prior-collaboration edges with 55 teammates.
+},
+{
+developer_id Dev_177,
+reason Adds SHOULD Docker, REST API, Windows, Python; adds team-distinct COULD H2; prior-collaboration edges with 55 teammates.
+}
+],
+must_coverage_summary No MUST requirements were defined for this project.,
+should_could_summary All 5 SHOULD requirements are covered, including Mobile, Docker, REST API, Windows, Python. COULD coverage is 6771, with examples such as Artificial Intelligence, Cloud, Desktop Standalone, Embedded Systems, Extended Reality, Hardware, IoT, Web (+59 more).,
+collaboration_summary 1515 team pairings have prior-collaboration edges. The strongest recorded tie is Dev_479–Dev_165 (N=3).,
+main_limitation Lower-priority COULD gaps remain Kafka, Leaflet, Okta, ThingsBoard.
+}
+]
+}

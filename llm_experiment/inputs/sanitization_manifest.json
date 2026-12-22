@@ -1,0 +1,49 @@
+{
+  "release_note": "Public derivative of the contemporaneous sanitization manifest. Original target-project identifiers and the local destination path were removed before release.",
+  "original_manifest_sha256": "4463769538ebec2d9a8924e9104ed3457129e803f87ddf2befd9583774d192c6",
+  "target_projects": {
+    "projects": 16,
+    "removed_fields": [
+      "original_id",
+      "team_size_oficial_project_user",
+      "team_size_recuperado_via_tarefa_extra",
+      "membros_com_perfil_tecnico",
+      "members"
+    ],
+    "final_allowed_fields": [
+      "id",
+      "name (neutral label equal to id)",
+      "team_size",
+      "dominio",
+      "ecossistema",
+      "linguagens"
+    ],
+    "additional_removed_fields": [
+      "real project name",
+      "begin_date",
+      "finish_date",
+      "year",
+      "construction-process metadata"
+    ]
+  },
+  "base_final": {
+    "developers": 510,
+    "target_project_ids_removed_count": 16,
+    "affected_developers": 78,
+    "removed_projects_id_links": 91,
+    "removed_project_records": 91,
+    "preserved_fields": "All other fields and values were preserved in the private sanitized input.",
+    "developers_before_candidate_alignment": 512,
+    "removed_without_graph_node_count": 2,
+    "candidate_alignment_reason": "The GAs select only developers present in the graph; the LLM input was aligned to the same eligible set."
+  },
+  "unchanged_files": {
+    "prompt_sha256_source": "245a35001358c2c5801ba9ebd0517113ff027ee6e43a564df1686939a5d72c35",
+    "prompt_sha256_copy": "245a35001358c2c5801ba9ebd0517113ff027ee6e43a564df1686939a5d72c35",
+    "graph_sha256_source": "bbc9fe71aaa55891262bb875739329b56567b0619900b822d8dfb9393fa437cc",
+    "graph_sha256_copy": "bbc9fe71aaa55891262bb875739329b56567b0619900b822d8dfb9393fa437cc"
+  },
+  "residual_limitation": "The collaboration graph and consolidated competence evidence were preserved in the private input and may include retrospective evidence from 2025.",
+  "base_final_sha256": "0029ecbecf512f3a50bdc6d9669aa09618a3c0e4599c97621d821fa293b1d8ff",
+  "target_projects_sha256": "86df409915293aeb422445ec950e953a9a5663f3a6243d142c114544bfa2a282"
+}

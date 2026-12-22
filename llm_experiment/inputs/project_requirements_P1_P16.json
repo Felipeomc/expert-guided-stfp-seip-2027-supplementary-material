@@ -1,0 +1,1452 @@
+{
+  "projects": [
+    {
+      "id": "P1",
+      "name": "P1",
+      "team_size": 9,
+      "dominio": {
+        "must": [
+          "Mobile",
+          "Web"
+        ],
+        "should": [
+          "Artificial Intelligence",
+          "Cloud",
+          "IoT"
+        ],
+        "could": [
+          "Digital TV",
+          "Hardware"
+        ]
+      },
+      "ecossistema": {
+        "must": [],
+        "should": [
+          "AWS",
+          "Android",
+          "Docker",
+          "Google Gemini",
+          "Raspberry Pi",
+          "WebSocket",
+          "Windows",
+          "iOS"
+        ],
+        "could": [
+          ".NET",
+          "AWS IoT Core",
+          "AWS Lambda",
+          "AWS Step Functions",
+          "Amazon API Gateway",
+          "Amazon Lex",
+          "Amazon S3",
+          "Angular",
+          "Chart.js",
+          "Chrome OS",
+          "DVR",
+          "EJS",
+          "FFmpeg",
+          "Firebase",
+          "Ginga",
+          "HTTP",
+          "JWT",
+          "Jetpack Compose",
+          "Kafka",
+          "Kubernetes",
+          "LLaMA",
+          "LangChain",
+          "Linux",
+          "MQTT",
+          "MongoDB",
+          "MySQL",
+          "Next.js",
+          "Node.js",
+          "OAuth",
+          "Ollama",
+          "OpenAI API",
+          "OpenCV",
+          "PLC",
+          "PostgreSQL",
+          "Progressive Web App (PWA)",
+          "PyTorch",
+          "Pytesseract",
+          "Qdrant",
+          "Qwen",
+          "REST API",
+          "React",
+          "React Native",
+          "SAP",
+          "SQLite",
+          "Selenium",
+          "TensorFlow",
+          "Terraform",
+          "Unity",
+          "Vue.js",
+          "WMI",
+          "Windows Service"
+        ]
+      },
+      "linguagens": {
+        "must": [],
+        "should": [
+          "Java",
+          "Python"
+        ],
+        "could": [
+          "C",
+          "C#",
+          "CSS",
+          "Go",
+          "HTML",
+          "JavaScript",
+          "Kotlin",
+          "Lua",
+          "PowerShell",
+          "SQL",
+          "Shell Script",
+          "TypeScript"
+        ]
+      }
+    },
+    {
+      "id": "P10",
+      "name": "P10",
+      "team_size": 8,
+      "dominio": {
+        "must": [
+          "Web"
+        ],
+        "should": [
+          "Artificial Intelligence",
+          "Cloud",
+          "Hardware",
+          "Mobile"
+        ],
+        "could": [
+          "IoT"
+        ]
+      },
+      "ecossistema": {
+        "must": [],
+        "should": [
+          "AWS",
+          "AWS Glue",
+          "Amazon Bedrock",
+          "Amazon Kendra",
+          "Android",
+          "Angular",
+          "Docker",
+          "LLaMA",
+          "LangChain",
+          "Linux",
+          "Microsoft SQL Server",
+          "MongoDB",
+          "Okta",
+          "Ollama",
+          "REST API",
+          "Snowflake",
+          "Windows",
+          "iOS"
+        ],
+        "could": [
+          ".NET",
+          "AWS Lambda",
+          "AWS Step Functions",
+          "AWS Textract",
+          "Amazon API Gateway",
+          "Amazon DynamoDB",
+          "Amazon S3",
+          "Amazon SQS",
+          "Azure Document Intelligence",
+          "Azure OpenAI",
+          "ChromaDB",
+          "Claude",
+          "Django",
+          "ESC/POS",
+          "FFmpeg",
+          "FastAPI",
+          "FastText",
+          "Firebase",
+          "Google Gemini",
+          "HTTP",
+          "Hugging Face Transformers",
+          "Intel PCM",
+          "JWT",
+          "Kubernetes",
+          "Langflow",
+          "Liquibase",
+          "LlamaIndex",
+          "MQTT",
+          "Maven",
+          "Metabase",
+          "Microsoft SharePoint",
+          "MySQL",
+          "NFC",
+          "Node-RED",
+          "Node.js",
+          "NumPy",
+          "OAuth",
+          "OpenAI API",
+          "OpenSearch",
+          "PCI",
+          "PLC",
+          "Pandas",
+          "Progressive Web App (PWA)",
+          "PyTorch",
+          "Qwen",
+          "Raspberry Pi",
+          "React",
+          "Redis",
+          "SAP",
+          "SQLAlchemy",
+          "SQLite",
+          "Spring Boot",
+          "Stripe",
+          "TLS",
+          "Terraform",
+          "ThingsBoard",
+          "WMI",
+          "WebSocket",
+          "Wi-Fi",
+          "XGBoost",
+          "scikit-learn"
+        ]
+      },
+      "linguagens": {
+        "must": [],
+        "should": [
+          "CSS",
+          "HTML",
+          "Java",
+          "Python",
+          "SQL"
+        ],
+        "could": [
+          "Bash",
+          "C",
+          "C++",
+          "Go",
+          "JavaScript",
+          "Kotlin",
+          "Rust",
+          "SCSS",
+          "Shell Script",
+          "TypeScript"
+        ]
+      }
+    },
+    {
+      "id": "P11",
+      "name": "P11",
+      "team_size": 9,
+      "dominio": {
+        "must": [],
+        "should": [
+          "Cloud",
+          "Web"
+        ],
+        "could": [
+          "Artificial Intelligence",
+          "Embedded Systems",
+          "Extended Reality",
+          "Hardware",
+          "IoT",
+          "Mobile"
+        ]
+      },
+      "ecossistema": {
+        "must": [],
+        "should": [
+          "Docker"
+        ],
+        "could": [
+          ".NET",
+          "ASP.NET Core",
+          "AWS",
+          "Amazon DynamoDB",
+          "Android",
+          "Angular",
+          "EasyOCR",
+          "FastAPI",
+          "G-code",
+          "GPIO",
+          "HTTP",
+          "Klipper",
+          "Linux",
+          "MQTT",
+          "Maven",
+          "MongoDB",
+          "Moonraker",
+          "Node-RED",
+          "OPC UA",
+          "OpenCV",
+          "PCI",
+          "PLC",
+          "PPPoE",
+          "Progressive Web App (PWA)",
+          "REST API",
+          "RabbitMQ",
+          "Raspberry Pi",
+          "React",
+          "Redis",
+          "SAP",
+          "STM32",
+          "Spring Boot",
+          "TR-069",
+          "Tesseract",
+          "UPnP",
+          "Unity",
+          "WebSocket",
+          "Wi-Fi",
+          "XMPP",
+          "iOS"
+        ]
+      },
+      "linguagens": {
+        "must": [],
+        "should": [
+          "C",
+          "Java"
+        ],
+        "could": [
+          "Bash",
+          "C#",
+          "C++",
+          "CSS",
+          "Go",
+          "HTML",
+          "JavaScript",
+          "Lua",
+          "Python",
+          "SQL"
+        ]
+      }
+    },
+    {
+      "id": "P12",
+      "name": "P12",
+      "team_size": 4,
+      "dominio": {
+        "must": [],
+        "should": [
+          "Cloud",
+          "Embedded Systems"
+        ],
+        "could": [
+          "Extended Reality",
+          "IoT",
+          "Web"
+        ]
+      },
+      "ecossistema": {
+        "must": [],
+        "should": [
+          "Docker",
+          "Unity",
+          "iOS"
+        ],
+        "could": [
+          "G-code",
+          "GPIO",
+          "HTTP",
+          "Klipper",
+          "LLaMA",
+          "LangChain",
+          "Linux",
+          "MQTT",
+          "Moonraker",
+          "Node-RED",
+          "NumPy",
+          "OPC UA",
+          "OpenCV",
+          "Qwen",
+          "REST API",
+          "Raspberry Pi",
+          "SAP",
+          "STM32",
+          "Wi-Fi",
+          "Windows"
+        ]
+      },
+      "linguagens": {
+        "must": [],
+        "should": [
+          "Bash",
+          "C",
+          "CSS",
+          "Python"
+        ],
+        "could": [
+          "C++",
+          "Go",
+          "Java",
+          "Lua",
+          "MATLAB"
+        ]
+      }
+    },
+    {
+      "id": "P13",
+      "name": "P13",
+      "team_size": 4,
+      "dominio": {
+        "must": [
+          "Hardware"
+        ],
+        "should": [
+          "Web"
+        ],
+        "could": []
+      },
+      "ecossistema": {
+        "must": [
+          "NumPy"
+        ],
+        "should": [
+          "Linux"
+        ],
+        "could": [
+          "HMI",
+          "PyTorch",
+          "Windows",
+          "iOS"
+        ]
+      },
+      "linguagens": {
+        "must": [
+          "C",
+          "Python"
+        ],
+        "should": [
+          "C++"
+        ],
+        "could": [
+          "Bash",
+          "CSS",
+          "HTML",
+          "MATLAB"
+        ]
+      }
+    },
+    {
+      "id": "P14",
+      "name": "P14",
+      "team_size": 4,
+      "dominio": {
+        "must": [
+          "Web"
+        ],
+        "should": [],
+        "could": [
+          "Artificial Intelligence",
+          "Hardware",
+          "Mobile"
+        ]
+      },
+      "ecossistema": {
+        "must": [
+          "Angular",
+          "Progressive Web App (PWA)"
+        ],
+        "should": [
+          "Docker",
+          "Flask"
+        ],
+        "could": [
+          "AWS",
+          "Android",
+          "EJS",
+          "GenieACS",
+          "Google Maps",
+          "HTTP",
+          "Ionic",
+          "JWT",
+          "LLaMA",
+          "LangChain",
+          "Langflow",
+          "Leaflet",
+          "Linux",
+          "MQTT",
+          "Metabase",
+          "MySQL",
+          "NestJS",
+          "Next.js",
+          "Node-RED",
+          "Ollama",
+          "OpenAI API",
+          "OpenCV",
+          "PPPoE",
+          "Pandas",
+          "PostgreSQL",
+          "PyTorch",
+          "REST API",
+          "React",
+          "Spring Boot",
+          "TR-069",
+          "TR-181",
+          "TensorFlow",
+          "UPnP",
+          "Unity",
+          "Wi-Fi",
+          "iOS"
+        ]
+      },
+      "linguagens": {
+        "must": [
+          "CSS"
+        ],
+        "should": [
+          "Java",
+          "JavaScript"
+        ],
+        "could": [
+          "C",
+          "HTML",
+          "Lua",
+          "Python",
+          "Swift",
+          "TypeScript"
+        ]
+      }
+    },
+    {
+      "id": "P15",
+      "name": "P15",
+      "team_size": 5,
+      "dominio": {
+        "must": [],
+        "should": [
+          "Artificial Intelligence",
+          "Cloud",
+          "Hardware",
+          "IoT",
+          "SCADA",
+          "Web"
+        ],
+        "could": [
+          "Mobile"
+        ]
+      },
+      "ecossistema": {
+        "must": [],
+        "should": [
+          "AWS",
+          "Android",
+          "Angular",
+          "Docker",
+          "GPIO",
+          "Linux",
+          "MQTT",
+          "MongoDB",
+          "React",
+          "Spring Boot"
+        ],
+        "could": [
+          "EJS",
+          "Epson SDK",
+          "Firebase",
+          "HTTP",
+          "JWT",
+          "Jetpack Compose",
+          "Kafka",
+          "LLaMA",
+          "LangChain",
+          "Langflow",
+          "MySQL",
+          "NestJS",
+          "Node-RED",
+          "Ollama",
+          "Pandas",
+          "REST API",
+          "RFID",
+          "RS485",
+          "Raspberry Pi",
+          "React Native",
+          "Redis",
+          "SAP",
+          "ThingsBoard",
+          "WebSocket",
+          "Windows"
+        ]
+      },
+      "linguagens": {
+        "must": [],
+        "should": [
+          "HTML",
+          "Java",
+          "JavaScript",
+          "Kotlin",
+          "Python",
+          "SQL",
+          "TypeScript"
+        ],
+        "could": [
+          "C",
+          "C#",
+          "C++",
+          "CSS",
+          "MATLAB"
+        ]
+      }
+    },
+    {
+      "id": "P16",
+      "name": "P16",
+      "team_size": 9,
+      "dominio": {
+        "must": [],
+        "should": [
+          "Cloud",
+          "Mobile",
+          "Web"
+        ],
+        "could": [
+          "Artificial Intelligence",
+          "IoT"
+        ]
+      },
+      "ecossistema": {
+        "must": [],
+        "should": [
+          "AWS",
+          "AWS Lambda",
+          "Angular",
+          "Docker",
+          "MySQL"
+        ],
+        "could": [
+          ".NET",
+          "Amazon DynamoDB",
+          "Android",
+          "Django",
+          "Flask",
+          "H2",
+          "HMI",
+          "HTTP",
+          "Hugging Face Transformers",
+          "Ionic",
+          "JWT",
+          "Kafka",
+          "Kubernetes",
+          "LLaMA",
+          "Linux",
+          "MQTT",
+          "Metabase",
+          "Mistral",
+          "NestJS",
+          "Next.js",
+          "Node-RED",
+          "Node.js",
+          "OAuth",
+          "Okta",
+          "Ollama",
+          "PCI",
+          "PPPoE",
+          "Pandas",
+          "PostgreSQL",
+          "Progressive Web App (PWA)",
+          "Puppet",
+          "Puppeteer",
+          "REST API",
+          "RabbitMQ",
+          "React",
+          "Redis",
+          "SAP",
+          "Spring Boot",
+          "Spring Security",
+          "TensorFlow",
+          "Terraform",
+          "Unity",
+          "WebSocket",
+          "Windows",
+          "XGBoost",
+          "iOS",
+          "jsPDF"
+        ]
+      },
+      "linguagens": {
+        "must": [],
+        "should": [
+          "HTML",
+          "Java",
+          "JavaScript",
+          "SQL"
+        ],
+        "could": [
+          "C",
+          "C++",
+          "CSS",
+          "Python",
+          "Rust",
+          "Shell Script",
+          "Swift",
+          "TypeScript"
+        ]
+      }
+    },
+    {
+      "id": "P2",
+      "name": "P2",
+      "team_size": 8,
+      "dominio": {
+        "must": [],
+        "should": [
+          "Artificial Intelligence",
+          "Cloud",
+          "Embedded Systems",
+          "IoT",
+          "Web"
+        ],
+        "could": [
+          "Extended Reality",
+          "Hardware",
+          "Mobile",
+          "SCADA"
+        ]
+      },
+      "ecossistema": {
+        "must": [],
+        "should": [
+          "AWS",
+          "Docker",
+          "FastAPI",
+          "Linux",
+          "REST API",
+          "Raspberry Pi",
+          "TensorFlow",
+          "Windows"
+        ],
+        "could": [
+          ".NET",
+          "Amazon DynamoDB",
+          "Android",
+          "Angular",
+          "Bluetooth",
+          "ChromaDB",
+          "Django",
+          "Firebase",
+          "Flask",
+          "H2",
+          "HTTP",
+          "Hugging Face Transformers",
+          "Intel PCM",
+          "Ionic",
+          "LLaMA",
+          "LangChain",
+          "LlamaIndex",
+          "MLflow",
+          "MQTT",
+          "Maven",
+          "Mistral",
+          "MongoDB",
+          "Mosquitto",
+          "MySQL",
+          "NRSDK",
+          "OAuth",
+          "Ollama",
+          "OpenAI API",
+          "PCI",
+          "Pandas",
+          "PostgreSQL",
+          "Progressive Web App (PWA)",
+          "PyMuPDF",
+          "PySpark",
+          "PyTorch",
+          "React",
+          "Redis",
+          "SAP",
+          "SQLAlchemy",
+          "SQLite",
+          "Stable Diffusion",
+          "Tesseract",
+          "Unity",
+          "WMI",
+          "Wi-Fi",
+          "iOS",
+          "pgvector"
+        ]
+      },
+      "linguagens": {
+        "must": [],
+        "should": [
+          "Bash",
+          "C",
+          "C++",
+          "CSS",
+          "Java",
+          "Python",
+          "SQL"
+        ],
+        "could": [
+          "C#",
+          "Go",
+          "HTML",
+          "JavaScript",
+          "Kotlin",
+          "Rust"
+        ]
+      }
+    },
+    {
+      "id": "P3",
+      "name": "P3",
+      "team_size": 5,
+      "dominio": {
+        "must": [
+          "Cloud"
+        ],
+        "should": [
+          "Artificial Intelligence",
+          "Mobile",
+          "Web"
+        ],
+        "could": [
+          "Hardware",
+          "IoT"
+        ]
+      },
+      "ecossistema": {
+        "must": [
+          "AWS",
+          "Docker"
+        ],
+        "should": [
+          "AWS Step Functions",
+          "Amazon ECS",
+          "Amazon S3",
+          "Android",
+          "Kubernetes",
+          "PySpark",
+          "Redis",
+          "Windows",
+          "iOS"
+        ],
+        "could": [
+          ".NET",
+          "AWS Glue",
+          "AWS Lambda",
+          "Amazon Athena",
+          "Amazon CloudFront",
+          "Amazon CloudWatch",
+          "Amazon DynamoDB",
+          "Angular",
+          "EJS",
+          "FastAPI",
+          "Firebase",
+          "Google Gemini",
+          "Google Maps",
+          "HTTP",
+          "JWT",
+          "Linux",
+          "MLflow",
+          "MQTT",
+          "Metabase",
+          "MongoDB",
+          "MySQL",
+          "OAuth",
+          "Okta",
+          "Qwen",
+          "REST API",
+          "RabbitMQ",
+          "React",
+          "React Native",
+          "SAP",
+          "SQLAlchemy",
+          "SQLite",
+          "TLS",
+          "TWAIN",
+          "TensorFlow",
+          "TensorFlow Recommenders",
+          "Terraform",
+          "Unity",
+          "Vue.js",
+          "Wi-Fi",
+          "Windows Service",
+          "XMPP",
+          "scikit-learn"
+        ]
+      },
+      "linguagens": {
+        "must": [],
+        "should": [
+          "HTML",
+          "Python",
+          "SQL"
+        ],
+        "could": [
+          "C",
+          "C#",
+          "C++",
+          "Java",
+          "Rust",
+          "Shell Script"
+        ]
+      }
+    },
+    {
+      "id": "P4",
+      "name": "P4",
+      "team_size": 9,
+      "dominio": {
+        "must": [
+          "Web"
+        ],
+        "should": [
+          "Artificial Intelligence",
+          "Cloud",
+          "Mobile"
+        ],
+        "could": [
+          "Desktop Standalone",
+          "E-commerce",
+          "Embedded Systems",
+          "Hardware"
+        ]
+      },
+      "ecossistema": {
+        "must": [
+          "AWS"
+        ],
+        "should": [
+          "Android",
+          "Angular",
+          "Docker",
+          "Firebase",
+          "LLaMA",
+          "Ollama",
+          "Spring Boot",
+          "Terraform",
+          "Windows",
+          "iOS"
+        ],
+        "could": [
+          ".NET",
+          "AWS Glue",
+          "AWS Lambda",
+          "AWS Secrets Manager",
+          "Amazon Bedrock",
+          "Amazon DynamoDB",
+          "Amazon Kendra",
+          "Azure Document Intelligence",
+          "ChromaDB",
+          "Claude",
+          "DVR",
+          "Django",
+          "EJS",
+          "FastAPI",
+          "FastText",
+          "Flask",
+          "Google Document AI",
+          "Google Gemini",
+          "Google Maps",
+          "HMI",
+          "HTTP",
+          "Hugging Face Transformers",
+          "Intel PCM",
+          "JWT",
+          "KMDF",
+          "LangChain",
+          "Linux",
+          "Liquibase",
+          "LlamaIndex",
+          "MQTT",
+          "Maven",
+          "Microsoft SQL Server",
+          "MongoDB",
+          "MySQL",
+          "NFC",
+          "Next.js",
+          "NumPy",
+          "OAuth",
+          "Okta",
+          "OpenAI API",
+          "PCI",
+          "Pandas",
+          "PostgreSQL",
+          "Progressive Web App (PWA)",
+          "PyTorch",
+          "Qwen",
+          "REST API",
+          "Raspberry Pi",
+          "React",
+          "Recharts",
+          "Redis",
+          "SAP",
+          "SQLAlchemy",
+          "SQLite",
+          "Stripe",
+          "TLS",
+          "TensorFlow",
+          "Unity",
+          "WebSocket",
+          "Wi-Fi",
+          "Windows Service",
+          "XGBoost",
+          "pgvector",
+          "scikit-learn"
+        ]
+      },
+      "linguagens": {
+        "must": [],
+        "should": [
+          "C",
+          "Java",
+          "Python",
+          "SQL"
+        ],
+        "could": [
+          "Bash",
+          "C#",
+          "C++",
+          "CSS",
+          "Go",
+          "HTML",
+          "JavaScript",
+          "Kotlin",
+          "PowerShell",
+          "Rust",
+          "TypeScript"
+        ]
+      }
+    },
+    {
+      "id": "P5",
+      "name": "P5",
+      "team_size": 4,
+      "dominio": {
+        "must": [
+          "Web"
+        ],
+        "should": [
+          "Cloud",
+          "Mobile"
+        ],
+        "could": [
+          "Artificial Intelligence",
+          "Hardware"
+        ]
+      },
+      "ecossistema": {
+        "must": [],
+        "should": [
+          ".NET",
+          "Android",
+          "Docker",
+          "REST API",
+          "iOS"
+        ],
+        "could": [
+          "AWS",
+          "Bluetooth",
+          "DVR",
+          "HMI",
+          "Kafka",
+          "Linux",
+          "Load Cells",
+          "MQTT",
+          "Modbus",
+          "MySQL",
+          "NFC",
+          "OPC UA",
+          "Okta",
+          "PLC",
+          "Position Sensors",
+          "Progressive Web App (PWA)",
+          "React",
+          "React Native",
+          "SAP",
+          "Stepper Motors",
+          "Wi-Fi",
+          "Windows"
+        ]
+      },
+      "linguagens": {
+        "must": [],
+        "should": [
+          "Python"
+        ],
+        "could": [
+          "Bash",
+          "C",
+          "C#",
+          "Go",
+          "HTML",
+          "Java",
+          "JavaScript",
+          "MATLAB",
+          "Ruby",
+          "SQL"
+        ]
+      }
+    },
+    {
+      "id": "P6",
+      "name": "P6",
+      "team_size": 7,
+      "dominio": {
+        "must": [],
+        "should": [
+          "Cloud",
+          "Mobile",
+          "Web"
+        ],
+        "could": [
+          "Artificial Intelligence",
+          "Embedded Systems",
+          "Hardware"
+        ]
+      },
+      "ecossistema": {
+        "must": [
+          "Android",
+          "iOS"
+        ],
+        "should": [
+          ".NET",
+          "AWS",
+          "Angular",
+          "Docker",
+          "HTTP",
+          "MQTT",
+          "React",
+          "SQLite",
+          "Spring Boot",
+          "Unity"
+        ],
+        "could": [
+          "AWS Glue",
+          "AWS Step Functions",
+          "Amazon ECS",
+          "Amazon S3",
+          "FastAPI",
+          "Firebase",
+          "Flask",
+          "Google Maps",
+          "JWT",
+          "Kubernetes",
+          "Leaflet",
+          "Linux",
+          "MLflow",
+          "Maven",
+          "MySQL",
+          "NestJS",
+          "Next.js",
+          "OpenCV",
+          "PostgreSQL",
+          "Progressive Web App (PWA)",
+          "PySpark",
+          "PyTorch",
+          "REST API",
+          "React Native",
+          "Redis",
+          "SAP",
+          "SQLAlchemy",
+          "Stripe",
+          "TensorFlow",
+          "TensorFlow Recommenders",
+          "Terraform",
+          "Wi-Fi",
+          "Windows"
+        ]
+      },
+      "linguagens": {
+        "must": [],
+        "should": [
+          "C",
+          "C#",
+          "Java",
+          "Python",
+          "SQL",
+          "TypeScript"
+        ],
+        "could": [
+          "CSS",
+          "Go",
+          "HTML",
+          "JavaScript",
+          "Kotlin",
+          "Rust",
+          "Swift"
+        ]
+      }
+    },
+    {
+      "id": "P7",
+      "name": "P7",
+      "team_size": 5,
+      "dominio": {
+        "must": [
+          "Web"
+        ],
+        "should": [
+          "Artificial Intelligence",
+          "Cloud",
+          "Hardware",
+          "Mobile"
+        ],
+        "could": [
+          "Embedded Systems"
+        ]
+      },
+      "ecossistema": {
+        "must": [],
+        "should": [
+          "AWS",
+          "Android",
+          "Angular",
+          "ChromaDB",
+          "Docker",
+          "FastAPI",
+          "Hugging Face Transformers",
+          "LLaMA",
+          "LangChain",
+          "LlamaIndex",
+          "Microsoft SQL Server",
+          "MongoDB",
+          "NFC",
+          "OpenAI API",
+          "Pandas",
+          "PyTorch",
+          "REST API",
+          "SAP",
+          "TLS",
+          "TensorFlow",
+          "scikit-learn"
+        ],
+        "could": [
+          "AWS Glue",
+          "Amazon Bedrock",
+          "Amazon Kendra",
+          "BeautifulSoup",
+          "Claude",
+          "Django",
+          "FastText",
+          "Flask",
+          "HTTP",
+          "Intel PCM",
+          "Ionic",
+          "JWT",
+          "Kubernetes",
+          "Linux",
+          "Next.js",
+          "NumPy",
+          "Ollama",
+          "OpenCV",
+          "PLC",
+          "PostgreSQL",
+          "Progressive Web App (PWA)",
+          "Qwen",
+          "React",
+          "Recharts",
+          "Redis",
+          "SQLAlchemy",
+          "Selenium",
+          "Spring Boot",
+          "Vue.js",
+          "WMI",
+          "Windows",
+          "XGBoost",
+          "pgvector"
+        ]
+      },
+      "linguagens": {
+        "must": [],
+        "should": [
+          "CSS",
+          "HTML",
+          "Python",
+          "SQL"
+        ],
+        "could": [
+          "Bash",
+          "C",
+          "Java",
+          "JavaScript",
+          "Rust",
+          "TypeScript"
+        ]
+      }
+    },
+    {
+      "id": "P8",
+      "name": "P8",
+      "team_size": 5,
+      "dominio": {
+        "must": [
+          "Web"
+        ],
+        "should": [
+          "Cloud",
+          "Mobile"
+        ],
+        "could": [
+          "Hardware",
+          "SCADA"
+        ]
+      },
+      "ecossistema": {
+        "must": [
+          "AWS"
+        ],
+        "should": [
+          "Android",
+          "Angular",
+          "Docker",
+          "Node.js",
+          "REST API",
+          "React",
+          "SAP",
+          "Spring Boot"
+        ],
+        "could": [
+          ".NET",
+          "Amazon Cognito",
+          "Amazon DynamoDB",
+          "Amazon Polly",
+          "Falcon",
+          "HTTP",
+          "Ionic",
+          "Linux",
+          "MQTT",
+          "MongoDB",
+          "MySQL",
+          "NestJS",
+          "NumPy",
+          "OAuth",
+          "PCI",
+          "Pandas",
+          "PostgreSQL",
+          "Raspberry Pi",
+          "Spring Security",
+          "Terraform",
+          "ThingsBoard",
+          "Unity",
+          "WebSocket",
+          "Wi-Fi",
+          "Windows",
+          "Windows Service",
+          "iOS",
+          "scikit-learn"
+        ]
+      },
+      "linguagens": {
+        "must": [],
+        "should": [
+          "C",
+          "CSS",
+          "HTML",
+          "Java",
+          "JavaScript",
+          "Python",
+          "SQL",
+          "TypeScript"
+        ],
+        "could": [
+          "Rust",
+          "SCSS"
+        ]
+      }
+    },
+    {
+      "id": "P9",
+      "name": "P9",
+      "team_size": 6,
+      "dominio": {
+        "must": [],
+        "should": [
+          "Mobile"
+        ],
+        "could": [
+          "Artificial Intelligence",
+          "Cloud",
+          "Desktop Standalone",
+          "Embedded Systems",
+          "Extended Reality",
+          "Hardware",
+          "IoT",
+          "Web"
+        ]
+      },
+      "ecossistema": {
+        "must": [],
+        "should": [
+          "Docker",
+          "REST API",
+          "Windows"
+        ],
+        "could": [
+          ".NET",
+          "AWS",
+          "AWS Lambda",
+          "AWS Secrets Manager",
+          "Amazon DynamoDB",
+          "Android",
+          "Angular",
+          "Bluetooth",
+          "Bluetooth Low Energy",
+          "FastAPI",
+          "Flask",
+          "H2",
+          "HTTP",
+          "Intel PCM",
+          "JWT",
+          "KMDF",
+          "Kafka",
+          "Kubernetes",
+          "LLaMA",
+          "Leaflet",
+          "Libre Hardware Monitor",
+          "Linux",
+          "Liquibase",
+          "MSRs",
+          "MongoDB",
+          "MySQL",
+          "NRSDK",
+          "Node.js",
+          "OAuth",
+          "Okta",
+          "Ollama",
+          "OpenCV",
+          "PCI",
+          "Progressive Web App (PWA)",
+          "PyTorch",
+          "RFID",
+          "RabbitMQ",
+          "Raspberry Pi",
+          "React",
+          "SAP",
+          "SQLite",
+          "Spring Boot",
+          "TLS",
+          "TensorFlow",
+          "ThingsBoard",
+          "Tortoise TTS",
+          "Unity",
+          "WMI",
+          "WebSocket",
+          "Wi-Fi",
+          "Windows Kernel",
+          "Windows Service",
+          "Xreal Air",
+          "iOS",
+          "scikit-learn",
+          "whisper.cpp"
+        ]
+      },
+      "linguagens": {
+        "must": [],
+        "should": [
+          "Python"
+        ],
+        "could": [
+          "C",
+          "C#",
+          "C++",
+          "CSS",
+          "Go",
+          "HTML",
+          "SQL"
+        ]
+      }
+    }
+  ]
+}

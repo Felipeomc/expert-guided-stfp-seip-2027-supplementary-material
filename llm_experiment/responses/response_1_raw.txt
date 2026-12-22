@@ -1,0 +1,586 @@
+11m36s
+{
+"model_reasoning_summary": "Teams were formed by guaranteeing MUST coverage first, then complete SHOULD coverage, then adding complementary COULD coverage. Collaboration history was used to favor cohesion without sacrificing higher-priority technical requirements. Only anonymized identifiers present in base_final.json were used.",
+"recommendations": [
+{
+"project_id": "P1",
+"project_name": "P1",
+"team_size": 9,
+"recommended_team": [
+{
+"developer_id": "Dev_178",
+"reason": "MUST: Mobile, Web; SHOULD: Artificial Intelligence, Cloud, IoT; COULD: FFmpeg, Firebase; graph history with 7/8 teammates."
+},
+{
+"developer_id": "Dev_655",
+"reason": "MUST: Mobile, Web; SHOULD: Artificial Intelligence, Cloud, IoT; COULD: Amazon API Gateway, Amazon S3; graph history with 7/8 teammates."
+},
+{
+"developer_id": "Dev_636",
+"reason": "MUST: Mobile, Web; SHOULD: Artificial Intelligence, Cloud, IoT; COULD: Chart.js, PostgreSQL; graph history with 7/8 teammates."
+},
+{
+"developer_id": "Dev_447",
+"reason": "MUST: Mobile, Web; SHOULD: Artificial Intelligence, AWS, Android; COULD: MongoDB, EJS; graph history with 7/8 teammates."
+},
+{
+"developer_id": "Dev_27",
+"reason": "MUST: Mobile, Web; SHOULD: Python; graph history with 7/8 teammates."
+},
+{
+"developer_id": "Dev_482",
+"reason": "MUST: Mobile, Web; SHOULD: Android, Docker, iOS; COULD: PLC, Progressive Web App (PWA); graph history with 7/8 teammates."
+},
+{
+"developer_id": "Dev_578",
+"reason": "MUST: Mobile, Web; SHOULD: Artificial Intelligence, Cloud, Android; COULD: Go, .NET; graph history with 7/8 teammates."
+},
+{
+"developer_id": "Dev_303",
+"reason": "MUST: Mobile, Web; SHOULD: Cloud, Android, Docker; COULD: Digital TV, Hardware."
+},
+{
+"developer_id": "Dev_435",
+"reason": "MUST: Mobile, Web; SHOULD: Cloud, IoT, AWS; COULD: Jetpack Compose, Kafka; graph history with 7/8 teammates."
+}
+],
+"must_coverage_summary": "Complete MUST coverage. Mobile: Dev_178, Dev_655, Dev_636, and others; Web: Dev_178, Dev_655, Dev_636, and others.",
+"should_could_summary": "All 13 SHOULD requirements are covered; examples: Artificial Intelligence, Cloud, AWS, Android, Java, Python. COULD coverage 64/65; gaps: Chrome OS.",
+"collaboration_summary": "28/36 pairings have graph edges; strongest examples: Dev_178-Dev_655 (w=1, N=4), Dev_178-Dev_636 (w=0.75, N=3).",
+"main_limitation": "No MUST/SHOULD gap; remaining COULD gaps: Chrome OS; 8/36 pairings lack graph history."
+},
+{
+"project_id": "P10",
+"project_name": "P10",
+"team_size": 8,
+"recommended_team": [
+{
+"developer_id": "Dev_183",
+"reason": "MUST: Web; SHOULD: Snowflake, Artificial Intelligence, Cloud; COULD: AWS Step Functions, ESC/POS; graph history with 7/7 teammates."
+},
+{
+"developer_id": "Dev_354",
+"reason": "MUST: Web; SHOULD: AWS Glue, Artificial Intelligence, Cloud; COULD: ChromaDB, Claude; graph history with 4/7 teammates."
+},
+{
+"developer_id": "Dev_27",
+"reason": "MUST: Web; SHOULD: Mobile, Python; graph history with 7/7 teammates."
+},
+{
+"developer_id": "Dev_615",
+"reason": "MUST: Web; SHOULD: Artificial Intelligence, Cloud, Mobile; COULD: Azure OpenAI, Google Gemini; graph history with 6/7 teammates."
+},
+{
+"developer_id": "Dev_181",
+"reason": "MUST: Web; SHOULD: Cloud, Hardware, Mobile; COULD: Metabase, Raspberry Pi; graph history with 4/7 teammates."
+},
+{
+"developer_id": "Dev_532",
+"reason": "MUST: Web; SHOULD: Artificial Intelligence, Cloud, Mobile; COULD: JavaScript, Maven; graph history with 6/7 teammates."
+},
+{
+"developer_id": "Dev_363",
+"reason": "MUST: Web; SHOULD: Cloud, Mobile, AWS; COULD: .NET, AWS Lambda; graph history with 6/7 teammates."
+},
+{
+"developer_id": "Dev_486",
+"reason": "MUST: Web; SHOULD: Artificial Intelligence, Cloud, Mobile; COULD: AWS Textract, Amazon SQS; graph history with 6/7 teammates."
+}
+],
+"must_coverage_summary": "Complete MUST coverage. Web: Dev_183, Dev_354, Dev_27, and others.",
+"should_could_summary": "All 27 SHOULD requirements are covered; examples: Artificial Intelligence, Cloud, AWS, AWS Glue, CSS, HTML. COULD coverage 64/72; gaps: FFmpeg, Langflow, Microsoft SharePoint, PLC, WMI, plus others.",
+"collaboration_summary": "23/28 pairings have graph edges; strongest examples: Dev_183-Dev_363 (w=1, N=4), Dev_27-Dev_486 (w=1, N=4).",
+"main_limitation": "No MUST/SHOULD gap; remaining COULD gaps: FFmpeg, Langflow, Microsoft SharePoint, PLC, plus others; 5/28 pairings lack graph history."
+},
+{
+"project_id": "P11",
+"project_name": "P11",
+"team_size": 9,
+"recommended_team": [
+{
+"developer_id": "Dev_205",
+"reason": "SHOULD: Cloud, Web, Docker; COULD: .NET, ASP.NET Core; graph history with 6/8 teammates."
+},
+{
+"developer_id": "Dev_250",
+"reason": "SHOULD: Cloud, Web, Docker; COULD: PLC, Artificial Intelligence; graph history with 6/8 teammates."
+},
+{
+"developer_id": "Dev_154",
+"reason": "SHOULD: Cloud, Web, Docker; COULD: Artificial Intelligence, Hardware; graph history with 6/8 teammates."
+},
+{
+"developer_id": "Dev_349",
+"reason": "SHOULD: C; COULD: Artificial Intelligence, Embedded Systems; graph history with 6/8 teammates."
+},
+{
+"developer_id": "Dev_716",
+"reason": "SHOULD: Cloud, Docker, C; COULD: G-code, Klipper; graph history with 1/8 teammates."
+},
+{
+"developer_id": "Dev_398",
+"reason": "SHOULD: Cloud, Docker, C; COULD: Artificial Intelligence, Hardware; graph history with 6/8 teammates."
+},
+{
+"developer_id": "Dev_202",
+"reason": "SHOULD: Cloud, Web, Docker; COULD: Hardware, AWS; graph history with 6/8 teammates."
+},
+{
+"developer_id": "Dev_536",
+"reason": "SHOULD: Cloud, Web, Docker; COULD: FastAPI, OpenCV; graph history with 1/8 teammates."
+},
+{
+"developer_id": "Dev_143",
+"reason": "SHOULD: C; COULD: C++; graph history with 6/8 teammates."
+}
+],
+"must_coverage_summary": "No MUST requirements are specified.",
+"should_could_summary": "All 5 SHOULD requirements are covered; examples: Cloud, Web, Docker, C, Java. COULD coverage 50/56; gaps: Extended Reality, EasyOCR, Maven, RabbitMQ, Tesseract, plus others.",
+"collaboration_summary": "22/36 pairings have graph edges; strongest examples: Dev_205-Dev_250 (w=1, N=4), Dev_205-Dev_349 (w=1, N=4).",
+"main_limitation": "No MUST/SHOULD gap; remaining COULD gaps: Extended Reality, EasyOCR, Maven, RabbitMQ, plus others; 14/36 pairings lack graph history."
+},
+{
+"project_id": "P12",
+"project_name": "P12",
+"team_size": 4,
+"recommended_team": [
+{
+"developer_id": "Dev_335",
+"reason": "SHOULD: Unity, iOS, Bash; COULD: Extended Reality, LLaMA; graph history with 3/3 teammates."
+},
+{
+"developer_id": "Dev_458",
+"reason": "SHOULD: Docker, C, Python; COULD: IoT, Web; graph history with 3/3 teammates."
+},
+{
+"developer_id": "Dev_370",
+"reason": "SHOULD: Cloud, Embedded Systems, Docker; COULD: GPIO, STM32; graph history with 2/3 teammates."
+},
+{
+"developer_id": "Dev_438",
+"reason": "SHOULD: Cloud, Docker, C; COULD: Raspberry Pi, Web; graph history with 2/3 teammates."
+}
+],
+"must_coverage_summary": "No MUST requirements are specified.",
+"should_could_summary": "All 9 SHOULD requirements are covered; examples: Cloud, Embedded Systems, Docker, Unity, Bash, C. COULD coverage 25/28; gaps: G-code, Klipper, Moonraker.",
+"collaboration_summary": "5/6 pairings have graph edges; strongest examples: Dev_335-Dev_458 (w=0.9, N=5), Dev_335-Dev_438 (w=0.75, N=3).",
+"main_limitation": "No MUST/SHOULD gap; remaining COULD gaps: G-code, Klipper, Moonraker; 1/6 pairings lack graph history."
+},
+{
+"project_id": "P13",
+"project_name": "P13",
+"team_size": 4,
+"recommended_team": [
+{
+"developer_id": "Dev_142",
+"reason": "MUST: C; SHOULD: Web; COULD: HMI, iOS; graph history with 2/3 teammates."
+},
+{
+"developer_id": "Dev_688",
+"reason": "MUST: NumPy, C, Python; SHOULD: Web; COULD: CSS; graph history with 3/3 teammates."
+},
+{
+"developer_id": "Dev_81",
+"reason": "MUST: Hardware, C; SHOULD: Web, Linux; COULD: HTML, Windows; graph history with 3/3 teammates."
+},
+{
+"developer_id": "Dev_370",
+"reason": "MUST: Hardware, C; SHOULD: C++, Web, Linux; COULD: MATLAB; graph history with 2/3 teammates."
+}
+],
+"must_coverage_summary": "Complete MUST coverage. Hardware: Dev_81, Dev_370; NumPy: Dev_688; C: Dev_142, Dev_688, Dev_81, and others; Python: Dev_688.",
+"should_could_summary": "All 3 SHOULD requirements are covered; examples: Web, Linux, C++. COULD coverage 7/8; gaps: PyTorch.",
+"collaboration_summary": "5/6 pairings have graph edges; strongest examples: Dev_81-Dev_370 (w=0.9, N=5), Dev_142-Dev_81 (w=0.75, N=3).",
+"main_limitation": "NumPy and Python MUST coverage depends on Dev_688; PyTorch is the only uncovered COULD item."
+},
+{
+"project_id": "P14",
+"project_name": "P14",
+"team_size": 4,
+"recommended_team": [
+{
+"developer_id": "Dev_250",
+"reason": "MUST: Web, Angular, Progressive Web App (PWA), CSS; SHOULD: Docker, Flask, Java; COULD: MySQL, NestJS; graph history with 2/3 teammates."
+},
+{
+"developer_id": "Dev_205",
+"reason": "MUST: Web, Angular, Progressive Web App (PWA); SHOULD: Docker, Java, JavaScript; COULD: Android, iOS; graph history with 2/3 teammates."
+},
+{
+"developer_id": "Dev_398",
+"reason": "MUST: Angular; SHOULD: Docker, Java, JavaScript; COULD: Spring Boot, Artificial Intelligence; graph history with 3/3 teammates."
+},
+{
+"developer_id": "Dev_468",
+"reason": "MUST: Web, Angular, Progressive Web App (PWA), CSS; SHOULD: Docker, Flask; COULD: EJS, GenieACS; graph history with 1/3 teammates."
+}
+],
+"must_coverage_summary": "Complete MUST coverage. Web: Dev_250, Dev_205, Dev_468; Angular: Dev_250, Dev_205, Dev_398, and others; Progressive Web App (PWA): Dev_250, Dev_205, Dev_468; CSS: Dev_250, Dev_468.",
+"should_could_summary": "All 4 SHOULD requirements are covered; examples: Docker, Flask, Java, JavaScript. COULD coverage 35/45; gaps: Google Maps, Ionic, Leaflet, MQTT, Next.js, plus others.",
+"collaboration_summary": "4/6 pairings have graph edges; strongest examples: Dev_250-Dev_205 (w=1, N=4), Dev_398-Dev_468 (w=1, N=4).",
+"main_limitation": "No MUST/SHOULD gap; remaining COULD gaps: Google Maps, Ionic, Leaflet, MQTT, plus others; 2/6 pairings lack graph history."
+},
+{
+"project_id": "P15",
+"project_name": "P15",
+"team_size": 5,
+"recommended_team": [
+{
+"developer_id": "Dev_582",
+"reason": "SHOULD: MongoDB, TypeScript, Artificial Intelligence; COULD: Epson SDK, Firebase; graph history with 3/4 teammates."
+},
+{
+"developer_id": "Dev_398",
+"reason": "SHOULD: Artificial Intelligence, Cloud, Hardware; COULD: LLaMA, LangChain; graph history with 2/4 teammates."
+},
+{
+"developer_id": "Dev_27",
+"reason": "SHOULD: Web, Python; COULD: Mobile; graph history with 4/4 teammates."
+},
+{
+"developer_id": "Dev_608",
+"reason": "SHOULD: IoT, SCADA, Web; COULD: EJS, HTTP; graph history with 3/4 teammates."
+},
+{
+"developer_id": "Dev_500",
+"reason": "SHOULD: Artificial Intelligence, Web, AWS; COULD: Mobile, ThingsBoard; graph history with 4/4 teammates."
+}
+],
+"must_coverage_summary": "No MUST requirements are specified.",
+"should_could_summary": "All 23 SHOULD requirements are covered; examples: Artificial Intelligence, Cloud, AWS, Android, HTML, Java. All 31 COULD requirements are covered.",
+"collaboration_summary": "8/10 pairings have graph edges; strongest examples: Dev_582-Dev_27 (w=0.75, N=3), Dev_398-Dev_27 (w=0.75, N=3).",
+"main_limitation": "No technical coverage gap; 2/10 pairings lack recorded graph history."
+},
+{
+"project_id": "P16",
+"project_name": "P16",
+"team_size": 9,
+"recommended_team": [
+{
+"developer_id": "Dev_183",
+"reason": "SHOULD: Cloud, Mobile, Web; COULD: C++, Artificial Intelligence; graph history with 7/8 teammates."
+},
+{
+"developer_id": "Dev_351",
+"reason": "SHOULD: Mobile, Web, Docker; COULD: Artificial Intelligence, .NET; graph history with 8/8 teammates."
+},
+{
+"developer_id": "Dev_679",
+"reason": "SHOULD: Cloud, Mobile, Web; COULD: Django, Flask; graph history with 6/8 teammates."
+},
+{
+"developer_id": "Dev_363",
+"reason": "SHOULD: Cloud, Mobile, Web; COULD: .NET, Android; graph history with 8/8 teammates."
+},
+{
+"developer_id": "Dev_500",
+"reason": "SHOULD: Mobile, Web, AWS; COULD: Artificial Intelligence, Okta; graph history with 8/8 teammates."
+},
+{
+"developer_id": "Dev_482",
+"reason": "SHOULD: Mobile, Web, Docker; COULD: Android, Progressive Web App (PWA); graph history with 8/8 teammates."
+},
+{
+"developer_id": "Dev_509",
+"reason": "SHOULD: Mobile, Web, Angular; COULD: H2, JWT; graph history with 5/8 teammates."
+},
+{
+"developer_id": "Dev_181",
+"reason": "SHOULD: Cloud, Mobile, Web; COULD: OAuth, Redis; graph history with 7/8 teammates."
+},
+{
+"developer_id": "Dev_423",
+"reason": "SHOULD: Web, AWS, Angular; COULD: IoT, Kafka; graph history with 5/8 teammates."
+}
+],
+"must_coverage_summary": "No MUST requirements are specified.",
+"should_could_summary": "All 12 SHOULD requirements are covered; examples: Cloud, Mobile, AWS, AWS Lambda, HTML, Java. COULD coverage 51/57; gaps: HMI, Hugging Face Transformers, Ionic, Mistral, Node.js, plus others.",
+"collaboration_summary": "31/36 pairings have graph edges; strongest examples: Dev_183-Dev_363 (w=1, N=4), Dev_363-Dev_181 (w=1, N=4).",
+"main_limitation": "No MUST/SHOULD gap; remaining COULD gaps: HMI, Hugging Face Transformers, Ionic, Mistral, plus others; 5/36 pairings lack graph history."
+},
+{
+"project_id": "P2",
+"project_name": "P2",
+"team_size": 8,
+"recommended_team": [
+{
+"developer_id": "Dev_169",
+"reason": "SHOULD: Artificial Intelligence, Cloud, Embedded Systems; COULD: PyMuPDF, PySpark; graph history with 6/7 teammates."
+},
+{
+"developer_id": "Dev_479",
+"reason": "SHOULD: Artificial Intelligence, Cloud, IoT; COULD: Ionic, OAuth; graph history with 7/7 teammates."
+},
+{
+"developer_id": "Dev_177",
+"reason": "SHOULD: Cloud, Embedded Systems, IoT; COULD: H2, MySQL; graph history with 6/7 teammates."
+},
+{
+"developer_id": "Dev_354",
+"reason": "SHOULD: Artificial Intelligence, Cloud, Web; COULD: Redis, Hardware; graph history with 7/7 teammates."
+},
+{
+"developer_id": "Dev_676",
+"reason": "SHOULD: Artificial Intelligence, Cloud, Embedded Systems; COULD: Amazon DynamoDB, LLaMA; graph history with 6/7 teammates."
+},
+{
+"developer_id": "Dev_545",
+"reason": "SHOULD: Embedded Systems, IoT, Web; COULD: Maven, Mosquitto; graph history with 5/7 teammates."
+},
+{
+"developer_id": "Dev_525",
+"reason": "SHOULD: Artificial Intelligence, Web, AWS; COULD: Mobile, LLaMA; graph history with 5/7 teammates."
+},
+{
+"developer_id": "Dev_165",
+"reason": "SHOULD: Artificial Intelligence, Web, AWS; COULD: Extended Reality, HTTP; graph history with 4/7 teammates."
+}
+],
+"must_coverage_summary": "No MUST requirements are specified.",
+"should_could_summary": "All 20 SHOULD requirements are covered; examples: Artificial Intelligence, Cloud, AWS, Docker, Bash, C. COULD coverage 54/57; gaps: SCADA, MLflow, Mistral.",
+"collaboration_summary": "23/28 pairings have graph edges; strongest examples: Dev_479-Dev_165 (w=0.75, N=3), Dev_177-Dev_165 (w=0.75, N=3).",
+"main_limitation": "No MUST/SHOULD gap; remaining COULD gaps: SCADA, MLflow, Mistral; 5/28 pairings lack graph history."
+},
+{
+"project_id": "P3",
+"project_name": "P3",
+"team_size": 5,
+"recommended_team": [
+{
+"developer_id": "Dev_538",
+"reason": "MUST: Cloud, AWS, Docker; SHOULD: AWS Step Functions, Amazon ECS, PySpark; COULD: FastAPI, Firebase; graph history with 3/4 teammates."
+},
+{
+"developer_id": "Dev_351",
+"reason": "MUST: Docker; SHOULD: Artificial Intelligence, Mobile, Web; COULD: .NET, Java; graph history with 4/4 teammates."
+},
+{
+"developer_id": "Dev_473",
+"reason": "MUST: Cloud, AWS, Docker; SHOULD: Kubernetes, Windows, Python; COULD: scikit-learn, AWS Lambda; graph history with 3/4 teammates."
+},
+{
+"developer_id": "Dev_154",
+"reason": "MUST: Cloud, AWS, Docker; SHOULD: Artificial Intelligence, Mobile, Web; COULD: HTTP, SAP; graph history with 3/4 teammates."
+},
+{
+"developer_id": "Dev_181",
+"reason": "MUST: Cloud, AWS, Docker; SHOULD: Mobile, Web, Amazon S3; COULD: Amazon CloudFront, Angular; graph history with 1/4 teammates."
+}
+],
+"must_coverage_summary": "Complete MUST coverage. Cloud: Dev_538, Dev_473, Dev_154, and others; AWS: Dev_538, Dev_473, Dev_154, and others; Docker: Dev_538, Dev_351, Dev_473, and others.",
+"should_could_summary": "All 15 SHOULD requirements are covered; examples: Artificial Intelligence, Mobile, AWS Step Functions, Amazon ECS, HTML, Python. COULD coverage 37/50; gaps: IoT, AWS Glue, Amazon Athena, EJS, Google Gemini, plus others.",
+"collaboration_summary": "7/10 pairings have graph edges; strongest examples: Dev_351-Dev_473 (w=0.9, N=5), Dev_473-Dev_154 (w=0.9, N=5).",
+"main_limitation": "No MUST/SHOULD gap; remaining COULD gaps: IoT, AWS Glue, Amazon Athena, EJS, plus others; 3/10 pairings lack graph history."
+},
+{
+"project_id": "P4",
+"project_name": "P4",
+"team_size": 9,
+"recommended_team": [
+{
+"developer_id": "Dev_183",
+"reason": "MUST: Web, AWS; SHOULD: Artificial Intelligence, Cloud, Mobile; COULD: MQTT, Maven; graph history with 6/8 teammates."
+},
+{
+"developer_id": "Dev_559",
+"reason": "MUST: Web, AWS; SHOULD: Mobile, Angular, Docker; COULD: HMI, Raspberry Pi; graph history with 5/8 teammates."
+},
+{
+"developer_id": "Dev_27",
+"reason": "MUST: Web; SHOULD: Mobile, Python; graph history with 8/8 teammates."
+},
+{
+"developer_id": "Dev_363",
+"reason": "MUST: Web, AWS; SHOULD: Cloud, Mobile, Android; COULD: .NET, AWS Lambda; graph history with 7/8 teammates."
+},
+{
+"developer_id": "Dev_500",
+"reason": "MUST: Web, AWS; SHOULD: Artificial Intelligence, Mobile; COULD: WebSocket, Okta; graph history with 7/8 teammates."
+},
+{
+"developer_id": "Dev_326",
+"reason": "MUST: Web, AWS; SHOULD: Artificial Intelligence, Cloud, Mobile; COULD: Embedded Systems, Flask; graph history with 6/8 teammates."
+},
+{
+"developer_id": "Dev_516",
+"reason": "MUST: Web, AWS; SHOULD: Cloud, Mobile, Android; COULD: DVR, .NET; graph history with 7/8 teammates."
+},
+{
+"developer_id": "Dev_354",
+"reason": "MUST: Web, AWS; SHOULD: Artificial Intelligence, Cloud, Android; COULD: AWS Glue, Amazon Bedrock; graph history with 4/8 teammates."
+},
+{
+"developer_id": "Dev_551",
+"reason": "MUST: Web, AWS; SHOULD: Artificial Intelligence, Cloud, Mobile; COULD: AWS Secrets Manager, Azure Document Intelligence; graph history with 6/8 teammates."
+}
+],
+"must_coverage_summary": "Complete MUST coverage. Web: Dev_183, Dev_559, Dev_27, and others; AWS: Dev_183, Dev_559, Dev_363, and others.",
+"should_could_summary": "All 17 SHOULD requirements are covered; examples: Artificial Intelligence, Cloud, Android, Angular, C, Java. COULD coverage 76/79; gaps: Desktop Standalone, E-commerce, Go.",
+"collaboration_summary": "28/36 pairings have graph edges; strongest examples: Dev_183-Dev_363 (w=1, N=4), Dev_27-Dev_326 (w=1, N=4).",
+"main_limitation": "No MUST/SHOULD gap; remaining COULD gaps: Desktop Standalone, E-commerce, Go; 8/36 pairings lack graph history."
+},
+{
+"project_id": "P5",
+"project_name": "P5",
+"team_size": 4,
+"recommended_team": [
+{
+"developer_id": "Dev_145",
+"reason": "MUST: Web; SHOULD: Mobile, Python, Cloud; COULD: Okta, Wi-Fi; graph history with 3/3 teammates."
+},
+{
+"developer_id": "Dev_214",
+"reason": "MUST: Web; SHOULD: Cloud, .NET, Android; COULD: C#, Hardware; graph history with 3/3 teammates."
+},
+{
+"developer_id": "Dev_81",
+"reason": "MUST: Web; SHOULD: Cloud, .NET, Docker; COULD: Modbus, JavaScript; graph history with 3/3 teammates."
+},
+{
+"developer_id": "Dev_370",
+"reason": "MUST: Web; SHOULD: Cloud, Android, Docker; COULD: Kafka, OPC UA; graph history with 3/3 teammates."
+}
+],
+"must_coverage_summary": "Complete MUST coverage. Web: Dev_145, Dev_214, Dev_81, and others.",
+"should_could_summary": "All 8 SHOULD requirements are covered; examples: Cloud, Mobile, .NET, Android, Python. COULD coverage 24/34; gaps: Artificial Intelligence, DVR, HMI, Load Cells, NFC, plus others.",
+"collaboration_summary": "6/6 pairings have graph edges; strongest examples: Dev_214-Dev_81 (w=0.9, N=5), Dev_81-Dev_370 (w=0.9, N=5).",
+"main_limitation": "No MUST/SHOULD gap; remaining COULD gaps: Artificial Intelligence, DVR, HMI, Load Cells, plus others."
+},
+{
+"project_id": "P6",
+"project_name": "P6",
+"team_size": 7,
+"recommended_team": [
+{
+"developer_id": "Dev_490",
+"reason": "MUST: Android, iOS; SHOULD: Cloud, Mobile, Web; COULD: Embedded Systems, Google Maps; graph history with 5/6 teammates."
+},
+{
+"developer_id": "Dev_311",
+"reason": "MUST: Android, iOS; SHOULD: Mobile, Web, Docker; COULD: Linux, Artificial Intelligence; graph history with 5/6 teammates."
+},
+{
+"developer_id": "Dev_494",
+"reason": "MUST: Android, iOS; SHOULD: React, Spring Boot; graph history with 5/6 teammates."
+},
+{
+"developer_id": "Dev_174",
+"reason": "MUST: Android, iOS; SHOULD: Cloud, Mobile, Web; COULD: REST API, Firebase; graph history with 4/6 teammates."
+},
+{
+"developer_id": "Dev_480",
+"reason": "MUST: Android, iOS; SHOULD: Mobile, Web, .NET; COULD: Firebase, Redis; graph history with 5/6 teammates."
+},
+{
+"developer_id": "Dev_538",
+"reason": "MUST: Android, iOS; SHOULD: Cloud, Mobile, Web; COULD: AWS Step Functions, Amazon ECS."
+},
+{
+"developer_id": "Dev_637",
+"reason": "MUST: Android, iOS; SHOULD: Mobile, Web, AWS; COULD: Flask, JWT; graph history with 4/6 teammates."
+}
+],
+"must_coverage_summary": "Complete MUST coverage. Android: Dev_490, Dev_311, Dev_494, and others; iOS: Dev_490, Dev_311, Dev_494, and others.",
+"should_could_summary": "All 19 SHOULD requirements are covered; examples: Cloud, Mobile, .NET, AWS, C, C#. COULD coverage 39/43; gaps: Hardware, AWS Glue, SQLAlchemy, HTML.",
+"collaboration_summary": "14/21 pairings have graph edges; strongest examples: Dev_490-Dev_311 (w=1, N=4), Dev_311-Dev_494 (w=1, N=4).",
+"main_limitation": "No MUST/SHOULD gap; remaining COULD gaps: Hardware, AWS Glue, SQLAlchemy, HTML; 7/21 pairings lack graph history."
+},
+{
+"project_id": "P7",
+"project_name": "P7",
+"team_size": 5,
+"recommended_team": [
+{
+"developer_id": "Dev_354",
+"reason": "MUST: Web; SHOULD: Artificial Intelligence, Cloud, Hardware; COULD: AWS Glue, Amazon Bedrock; graph history with 4/4 teammates."
+},
+{
+"developer_id": "Dev_326",
+"reason": "MUST: Web; SHOULD: SAP, Artificial Intelligence, Cloud; COULD: Embedded Systems, BeautifulSoup; graph history with 3/4 teammates."
+},
+{
+"developer_id": "Dev_27",
+"reason": "MUST: Web; SHOULD: Mobile, Python; graph history with 4/4 teammates."
+},
+{
+"developer_id": "Dev_525",
+"reason": "MUST: Web; SHOULD: Artificial Intelligence, Mobile, AWS; COULD: PLC, Vue.js; graph history with 4/4 teammates."
+},
+{
+"developer_id": "Dev_165",
+"reason": "MUST: Web; SHOULD: Artificial Intelligence, Mobile, AWS; COULD: Flask, HTTP; graph history with 3/4 teammates."
+}
+],
+"must_coverage_summary": "Complete MUST coverage. Web: Dev_354, Dev_326, Dev_27, and others.",
+"should_could_summary": "All 29 SHOULD requirements are covered; examples: Artificial Intelligence, Cloud, AWS, Android, CSS, HTML. All 40 COULD requirements are covered.",
+"collaboration_summary": "9/10 pairings have graph edges; strongest examples: Dev_326-Dev_27 (w=1, N=4), Dev_525-Dev_165 (w=0.75, N=3).",
+"main_limitation": "No technical coverage gap; 1/10 pairings lack recorded graph history."
+},
+{
+"project_id": "P8",
+"project_name": "P8",
+"team_size": 5,
+"recommended_team": [
+{
+"developer_id": "Dev_145",
+"reason": "MUST: Web, AWS; SHOULD: Mobile, Cloud, Android; COULD: OAuth, Spring Security; graph history with 4/4 teammates."
+},
+{
+"developer_id": "Dev_81",
+"reason": "MUST: Web, AWS; SHOULD: Cloud, Angular, Docker; COULD: MongoDB, Hardware; graph history with 4/4 teammates."
+},
+{
+"developer_id": "Dev_214",
+"reason": "MUST: Web, AWS; SHOULD: Cloud, Android, Angular; COULD: Raspberry Pi, WebSocket; graph history with 3/4 teammates."
+},
+{
+"developer_id": "Dev_688",
+"reason": "MUST: Web, AWS; SHOULD: Angular, Docker, Node.js; COULD: SCADA, NestJS; graph history with 3/4 teammates."
+},
+{
+"developer_id": "Dev_543",
+"reason": "MUST: Web; SHOULD: Android, Docker, SAP; COULD: Amazon Polly, Falcon; graph history with 4/4 teammates."
+}
+],
+"must_coverage_summary": "Complete MUST coverage. Web: Dev_145, Dev_81, Dev_214, and others; AWS: Dev_145, Dev_81, Dev_214, and others.",
+"should_could_summary": "All 18 SHOULD requirements are covered; examples: Cloud, Mobile, Android, Angular, C, CSS. COULD coverage 27/32; gaps: Amazon Cognito, Amazon DynamoDB, Ionic, Unity, SCSS.",
+"collaboration_summary": "9/10 pairings have graph edges; strongest examples: Dev_81-Dev_214 (w=0.9, N=5), Dev_145-Dev_81 (w=0.8, N=6).",
+"main_limitation": "No MUST/SHOULD gap; remaining COULD gaps: Amazon Cognito, Amazon DynamoDB, Ionic, Unity, plus others; 1/10 pairings lack graph history."
+},
+{
+"project_id": "P9",
+"project_name": "P9",
+"team_size": 6,
+"recommended_team": [
+{
+"developer_id": "Dev_449",
+"reason": "SHOULD: Mobile, Docker, REST API; COULD: Desktop Standalone, Embedded Systems; graph history with 3/5 teammates."
+},
+{
+"developer_id": "Dev_492",
+"reason": "SHOULD: Mobile, Docker, REST API; COULD: IoT, Angular; graph history with 3/5 teammates."
+},
+{
+"developer_id": "Dev_473",
+"reason": "SHOULD: Docker, Windows, Python; COULD: scikit-learn, Cloud; graph history with 5/5 teammates."
+},
+{
+"developer_id": "Dev_351",
+"reason": "SHOULD: Mobile, Docker, REST API; COULD: Artificial Intelligence, Web; graph history with 4/5 teammates."
+},
+{
+"developer_id": "Dev_154",
+"reason": "SHOULD: Mobile, Docker, REST API; COULD: Artificial Intelligence, Cloud; graph history with 4/5 teammates."
+},
+{
+"developer_id": "Dev_538",
+"reason": "SHOULD: Mobile, Docker, Windows; COULD: Artificial Intelligence, Cloud; graph history with 3/5 teammates."
+}
+],
+"must_coverage_summary": "No MUST requirements are specified.",
+"should_could_summary": "All 5 SHOULD requirements are covered; examples: Mobile, Docker, REST API, Python. All 71 COULD requirements are covered.",
+"collaboration_summary": "11/15 pairings have graph edges; strongest examples: Dev_473-Dev_351 (w=0.9, N=5), Dev_473-Dev_154 (w=0.9, N=5).",
+"main_limitation": "No technical coverage gap; 4/15 pairings lack recorded graph history."
+}
+]
+}

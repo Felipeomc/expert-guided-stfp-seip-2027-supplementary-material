@@ -1,0 +1,17 @@
+project_id,response_id,team_size,developer_ids,source_response,evaluator_record
+P1,response_1,9,Dev_178;Dev_655;Dev_636;Dev_447;Dev_27;Dev_482;Dev_578;Dev_303;Dev_435,../responses/response_1_raw.txt,response_1_evaluator_records.csv row 2
+P2,response_1,8,Dev_169;Dev_479;Dev_177;Dev_354;Dev_676;Dev_545;Dev_525;Dev_165,../responses/response_1_raw.txt,response_1_evaluator_records.csv row 3
+P3,response_1,5,Dev_538;Dev_351;Dev_473;Dev_154;Dev_181,../responses/response_1_raw.txt,response_1_evaluator_records.csv row 4
+P4,response_1,9,Dev_183;Dev_559;Dev_27;Dev_363;Dev_500;Dev_326;Dev_516;Dev_354;Dev_551,../responses/response_1_raw.txt,response_1_evaluator_records.csv row 5
+P5,response_1,4,Dev_145;Dev_214;Dev_81;Dev_370,../responses/response_1_raw.txt,response_1_evaluator_records.csv row 6
+P6,response_1,7,Dev_490;Dev_311;Dev_494;Dev_174;Dev_480;Dev_538;Dev_637,../responses/response_1_raw.txt,response_1_evaluator_records.csv row 7
+P7,response_1,5,Dev_354;Dev_326;Dev_27;Dev_525;Dev_165,../responses/response_1_raw.txt,response_1_evaluator_records.csv row 8
+P8,response_1,5,Dev_145;Dev_81;Dev_214;Dev_688;Dev_543,../responses/response_1_raw.txt,response_1_evaluator_records.csv row 9
+P9,response_1,6,Dev_449;Dev_492;Dev_473;Dev_351;Dev_154;Dev_538,../responses/response_1_raw.txt,response_1_evaluator_records.csv row 10
+P10,response_1,8,Dev_183;Dev_354;Dev_27;Dev_615;Dev_181;Dev_532;Dev_363;Dev_486,../responses/response_1_raw.txt,response_1_evaluator_records.csv row 11
+P11,response_1,9,Dev_205;Dev_250;Dev_154;Dev_349;Dev_716;Dev_398;Dev_202;Dev_536;Dev_143,../responses/response_1_raw.txt,response_1_evaluator_records.csv row 12
+P12,response_1,4,Dev_335;Dev_458;Dev_370;Dev_438,../responses/response_1_raw.txt,response_1_evaluator_records.csv row 13
+P13,response_1,4,Dev_142;Dev_688;Dev_81;Dev_370,../responses/response_1_raw.txt,response_1_evaluator_records.csv row 14
+P14,response_1,4,Dev_250;Dev_205;Dev_398;Dev_468,../responses/response_1_raw.txt,response_1_evaluator_records.csv row 15
+P15,response_1,5,Dev_582;Dev_398;Dev_27;Dev_608;Dev_500,../responses/response_1_raw.txt,response_1_evaluator_records.csv row 16
+P16,response_1,9,Dev_183;Dev_351;Dev_679;Dev_363;Dev_500;Dev_482;Dev_509;Dev_181;Dev_423,../responses/response_1_raw.txt,response_1_evaluator_records.csv row 17
